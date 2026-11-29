@@ -115682,6 +115682,36 @@
         "wholesalerResumeContactStatus": "未対応",
         "usageCategory": "介護保険レンタル",
         "note": "kintoneアプリID 197から自動連携（レコード番号: 1456）"
+      },
+      {
+        "id": "kintone-184-hospitalization-1028",
+        "recordDate": "2026-11-29",
+        "office": "鹿児島（ACG）",
+        "infoType": "入院（サービス停止）",
+        "recorder": "kintone自動連携",
+        "billingStartDateNew": "",
+        "billingStopDateCancel": "",
+        "billingStopDateHospital": "2026-11-29",
+        "wholesalerStopContactStatus": "未対応",
+        "billingStartDateDischarge": "",
+        "wholesalerResumeContactStatus": "未対応",
+        "usageCategory": "介護保険レンタル",
+        "note": "kintoneアプリID 184から自動連携（レコード番号: 1028）"
+      },
+      {
+        "id": "kintone-184-discharge-1028",
+        "recordDate": "9999-12-31",
+        "office": "鹿児島（ACG）",
+        "infoType": "退院（サービス開始）",
+        "recorder": "kintone自動連携",
+        "billingStartDateNew": "",
+        "billingStopDateCancel": "",
+        "billingStopDateHospital": "",
+        "wholesalerStopContactStatus": "未対応",
+        "billingStartDateDischarge": "9999-12-31",
+        "wholesalerResumeContactStatus": "未対応",
+        "usageCategory": "介護保険レンタル",
+        "note": "kintoneアプリID 184から自動連携（レコード番号: 1028）"
       }
     ],
     "plannedEquipment": [],
@@ -277044,6 +277074,21 @@
         "wholesalerResumeContactStatus": "未対応",
         "usageCategory": "介護保険レンタル",
         "note": "kintoneアプリID 197から自動連携（レコード番号: 850）"
+      },
+      {
+        "id": "kintone-197-moveout-850",
+        "recordDate": "2026-11-29",
+        "office": "鹿児島（ACG）",
+        "infoType": "施設入居解約",
+        "recorder": "kintone自動連携",
+        "billingStartDateNew": "",
+        "billingStopDateCancel": "2026-11-29",
+        "billingStopDateHospital": "",
+        "wholesalerStopContactStatus": "未対応",
+        "billingStartDateDischarge": "",
+        "wholesalerResumeContactStatus": "未対応",
+        "usageCategory": "介護保険レンタル",
+        "note": "kintoneアプリID 197から自動連携（レコード番号: 850）"
       }
     ],
     "plannedEquipment": [],
@@ -317503,6 +317548,36 @@
         "wholesalerResumeContactStatus": "未対応",
         "usageCategory": "介護保険レンタル",
         "note": "kintoneアプリID 184から自動連携（レコード番号: 1021）"
+      },
+      {
+        "id": "kintone-184-hospitalization-1027",
+        "recordDate": "2026-11-25",
+        "office": "鹿児島（ACG）",
+        "infoType": "入院（サービス停止）",
+        "recorder": "kintone自動連携",
+        "billingStartDateNew": "",
+        "billingStopDateCancel": "",
+        "billingStopDateHospital": "2026-11-25",
+        "wholesalerStopContactStatus": "未対応",
+        "billingStartDateDischarge": "",
+        "wholesalerResumeContactStatus": "未対応",
+        "usageCategory": "介護保険レンタル",
+        "note": "kintoneアプリID 184から自動連携（レコード番号: 1027）"
+      },
+      {
+        "id": "kintone-184-discharge-1027",
+        "recordDate": "9999-12-31",
+        "office": "鹿児島（ACG）",
+        "infoType": "退院（サービス開始）",
+        "recorder": "kintone自動連携",
+        "billingStartDateNew": "",
+        "billingStopDateCancel": "",
+        "billingStopDateHospital": "",
+        "wholesalerStopContactStatus": "未対応",
+        "billingStartDateDischarge": "9999-12-31",
+        "wholesalerResumeContactStatus": "未対応",
+        "usageCategory": "介護保険レンタル",
+        "note": "kintoneアプリID 184から自動連携（レコード番号: 1027）"
       }
     ],
     "plannedEquipment": [],
@@ -341419,6 +341494,21 @@
     "meetings": [],
     "changeRecords": [
       {
+        "id": "kintone-197-movein-934",
+        "recordDate": "2025-09-26",
+        "office": "鹿児島（ACG）",
+        "infoType": "施設入居新規",
+        "recorder": "kintone自動連携",
+        "billingStartDateNew": "2025-09-26",
+        "billingStopDateCancel": "",
+        "billingStopDateHospital": "",
+        "wholesalerStopContactStatus": "未対応",
+        "billingStartDateDischarge": "",
+        "wholesalerResumeContactStatus": "未対応",
+        "usageCategory": "介護保険レンタル",
+        "note": "kintoneアプリID 197から自動連携（レコード番号: 934）"
+      },
+      {
         "id": "1795839974344",
         "recordDate": "2026-11-28",
         "office": "鹿児島（ACG）",
@@ -341435,21 +341525,6 @@
         "demoEndDate": "",
         "note": "12月1日から歩行器レンタル追加",
         "reminder": "なし"
-      },
-      {
-        "id": "kintone-197-movein-934",
-        "recordDate": "2025-09-26",
-        "office": "鹿児島（ACG）",
-        "infoType": "施設入居新規",
-        "recorder": "kintone自動連携",
-        "billingStartDateNew": "2025-09-26",
-        "billingStopDateCancel": "",
-        "billingStopDateHospital": "",
-        "wholesalerStopContactStatus": "未対応",
-        "billingStartDateDischarge": "",
-        "wholesalerResumeContactStatus": "未対応",
-        "usageCategory": "介護保険レンタル",
-        "note": "kintoneアプリID 197から自動連携（レコード番号: 934）"
       },
       {
         "wholesalerResumeContactStatus": "未対応",
@@ -357531,6 +357606,36 @@
         "note": "kintoneアプリID 197から自動連携（レコード番号: 941）"
       },
       {
+        "id": "kintone-184-hospitalization-1025",
+        "recordDate": "2026-11-28",
+        "office": "鹿児島（ACG）",
+        "infoType": "入院（サービス停止）",
+        "recorder": "kintone自動連携",
+        "billingStartDateNew": "",
+        "billingStopDateCancel": "",
+        "billingStopDateHospital": "2026-11-28",
+        "wholesalerStopContactStatus": "未対応",
+        "billingStartDateDischarge": "",
+        "wholesalerResumeContactStatus": "未対応",
+        "usageCategory": "介護保険レンタル",
+        "note": "kintoneアプリID 184から自動連携（レコード番号: 1025）"
+      },
+      {
+        "id": "kintone-184-discharge-1025",
+        "recordDate": "9999-12-31",
+        "office": "鹿児島（ACG）",
+        "infoType": "退院（サービス開始）",
+        "recorder": "kintone自動連携",
+        "billingStartDateNew": "",
+        "billingStopDateCancel": "",
+        "billingStopDateHospital": "",
+        "wholesalerStopContactStatus": "未対応",
+        "billingStartDateDischarge": "9999-12-31",
+        "wholesalerResumeContactStatus": "未対応",
+        "usageCategory": "介護保険レンタル",
+        "note": "kintoneアプリID 184から自動連携（レコード番号: 1025）"
+      },
+      {
         "billingStartDateNew": "",
         "usageCategory": "介護保険レンタル",
         "demoStartDate": "2026-06-12",
@@ -357580,36 +357685,6 @@
         "note": "車いす用クッションレンタル追加",
         "demoEndDate": "",
         "id": "1784941215091"
-      },
-      {
-        "id": "kintone-184-hospitalization-1025",
-        "recordDate": "2026-11-28",
-        "office": "鹿児島（ACG）",
-        "infoType": "入院（サービス停止）",
-        "recorder": "kintone自動連携",
-        "billingStartDateNew": "",
-        "billingStopDateCancel": "",
-        "billingStopDateHospital": "2026-11-28",
-        "wholesalerStopContactStatus": "未対応",
-        "billingStartDateDischarge": "",
-        "wholesalerResumeContactStatus": "未対応",
-        "usageCategory": "介護保険レンタル",
-        "note": "kintoneアプリID 184から自動連携（レコード番号: 1025）"
-      },
-      {
-        "id": "kintone-184-discharge-1025",
-        "recordDate": "9999-12-31",
-        "office": "鹿児島（ACG）",
-        "infoType": "退院（サービス開始）",
-        "recorder": "kintone自動連携",
-        "billingStartDateNew": "",
-        "billingStopDateCancel": "",
-        "billingStopDateHospital": "",
-        "wholesalerStopContactStatus": "未対応",
-        "billingStartDateDischarge": "9999-12-31",
-        "wholesalerResumeContactStatus": "未対応",
-        "usageCategory": "介護保険レンタル",
-        "note": "kintoneアプリID 184から自動連携（レコード番号: 1025）"
       }
     ],
     "plannedEquipment": [],
@@ -387494,7 +387569,7 @@
       },
       {
         "id": "kintone-184-discharge-995",
-        "recordDate": "9999-12-31",
+        "recordDate": "2026-11-27",
         "office": "鹿児島（ACG）",
         "infoType": "退院（サービス開始）",
         "recorder": "kintone自動連携",
@@ -387502,7 +387577,7 @@
         "billingStopDateCancel": "",
         "billingStopDateHospital": "",
         "wholesalerStopContactStatus": "未対応",
-        "billingStartDateDischarge": "9999-12-31",
+        "billingStartDateDischarge": "2026-11-27",
         "wholesalerResumeContactStatus": "未対応",
         "usageCategory": "介護保険レンタル",
         "note": "kintoneアプリID 184から自動連携（レコード番号: 995）"
@@ -397121,23 +397196,6 @@
         "note": "kintoneアプリID 184から自動連携（レコード番号: 1023）"
       },
       {
-        "office": "福岡（Lichi）",
-        "wholesalerResumeContactStatus": "未対応",
-        "demoStartDate": "",
-        "usageCategory": "自費レンタル・介護保険レンタル",
-        "id": "1787733038803",
-        "note": "7月より要介護2の認定\n特殊寝台が自費レンタルと介護保険レンタルと重複請求になっているので、返金等の対応が必要",
-        "recordDate": "2026-08-26",
-        "wholesalerStopContactStatus": "未対応",
-        "recorder": "菊永",
-        "billingStartDateDischarge": "",
-        "billingStopDateCancel": "",
-        "billingStopDateHospital": "",
-        "infoType": "その他",
-        "demoEndDate": "",
-        "billingStartDateNew": ""
-      },
-      {
         "id": "kintone-184-hospitalization-1024",
         "recordDate": "2026-11-27",
         "office": "鹿児島（ACG）",
@@ -397166,6 +397224,23 @@
         "wholesalerResumeContactStatus": "未対応",
         "usageCategory": "介護保険レンタル",
         "note": "kintoneアプリID 184から自動連携（レコード番号: 1024）"
+      },
+      {
+        "office": "福岡（Lichi）",
+        "wholesalerResumeContactStatus": "未対応",
+        "demoStartDate": "",
+        "usageCategory": "自費レンタル・介護保険レンタル",
+        "id": "1787733038803",
+        "note": "7月より要介護2の認定\n特殊寝台が自費レンタルと介護保険レンタルと重複請求になっているので、返金等の対応が必要",
+        "recordDate": "2026-08-26",
+        "wholesalerStopContactStatus": "未対応",
+        "recorder": "菊永",
+        "billingStartDateDischarge": "",
+        "billingStopDateCancel": "",
+        "billingStopDateHospital": "",
+        "infoType": "その他",
+        "demoEndDate": "",
+        "billingStartDateNew": ""
       }
     ],
     "plannedEquipment": [],
