@@ -140663,7 +140663,7 @@
       },
       {
         "id": "kintone-184-discharge-981",
-        "recordDate": "9999-12-31",
+        "recordDate": "2026-12-03",
         "office": "鹿児島（ACG）",
         "infoType": "退院（サービス開始）",
         "recorder": "kintone自動連携",
@@ -140671,7 +140671,7 @@
         "billingStopDateCancel": "",
         "billingStopDateHospital": "",
         "wholesalerStopContactStatus": "未対応",
-        "billingStartDateDischarge": "9999-12-31",
+        "billingStartDateDischarge": "2026-12-03",
         "wholesalerResumeContactStatus": "未対応",
         "usageCategory": "介護保険レンタル",
         "note": "kintoneアプリID 184から自動連携（レコード番号: 981）"
@@ -323383,9 +323383,9 @@
     "kaipokeRegistrationStatus": "登録済",
     "insuranceNumber": "",
     "keyPerson": {
-      "relationship": "",
       "name": "",
-      "contact": ""
+      "contact": "",
+      "relationship": ""
     },
     "careSupportOffice": "あおぞら介護ステーション居宅介護支援事業所",
     "careManager": "今村 俊一",
@@ -323394,23 +323394,42 @@
     "isWelfareEquipmentUser": false,
     "meetings": [
       {
-        "id": "1796027752143",
-        "socialWorker": "",
-        "reminder": "なし",
+        "id": "1796284199547",
+        "date": "2026-12-03",
+        "office": "鹿児島（ACG）",
+        "type": "担当者会議（更新）",
+        "recorder": "杉井 宣太",
+        "place": "",
+        "attendees": "愛と結の街 さん 本人様 奥さま 今村CM 福祉用具 杉井",
         "careSupportOffice": "あおぞら介護ステーション居宅介護支援事業所",
         "careManager": "今村 俊一",
-        "office": "鹿児島（ACG）",
-        "type": "担当者会議（新規）",
-        "content": "PWC ベッド マットレス 介助バー 手すり ミニスロープ\n\nミニスロープ\n販売 レンタルの件\nレンタル希望\n今後 どうなるかわからないから いらない時に引き上げることができるのでレンタル希望。\nキッチンへ行くことが少ないため、不要になるかもとのお話もされる。\n\n他の手すりなどは使ったがバッチリとおっしゃる。\n\nスロープはレンタルで確定。",
-        "date": "2026-11-30",
-        "summary": "",
-        "usageCategory": "介護保険レンタル",
         "hospital": "",
-        "recorder": "杉井 宣太",
-        "attendees": "本人様、奥さま、今村CM、福祉用具 杉井",
+        "socialWorker": "",
+        "usageCategory": "介護保険レンタル",
         "carePlanStatus": "未確認",
         "serviceTicketStatus": "未確認",
-        "place": ""
+        "content": "手すりの追加、通所リハの追加。\n出入り口 の登りきった箇所に手すりないため バランスを崩しやすい。\n置き型またはポール型の手すりの検討。\n\n自宅で運動は難しい。離床、外出の機械、歩行 体を動かす為に通所リハビリの追加。\n本人 奥さま\nベッド 介助バー 手すりは\n問題なく使っている もう一箇所 ポール型か置き型の手すりがあればもう少し安全に動けるかと思う。\n追加したい。\n\n福祉用具\nポール型の手すりは壁 床にテンションかけるため 強度を確認 しつつ 納品検討。難しければ置き型の手すりで代用。\nスロープはやはり 購入ではなく、レンタルで継続。\n使わなくなったら邪魔になる 引き上げられるものでと 希望。\nリハ \n動きを見ながら 対応していく。\n食事などもある。\n",
+        "reminder": "なし",
+        "summary": ""
+      },
+      {
+        "content": "PWC ベッド マットレス 介助バー 手すり ミニスロープ\n\nミニスロープ\n販売 レンタルの件\nレンタル希望\n今後 どうなるかわからないから いらない時に引き上げることができるのでレンタル希望。\nキッチンへ行くことが少ないため、不要になるかもとのお話もされる。\n\n他の手すりなどは使ったがバッチリとおっしゃる。\n\nスロープはレンタルで確定。",
+        "place": "",
+        "reminder": "なし",
+        "recorder": "杉井 宣太",
+        "type": "担当者会議（新規）",
+        "hospital": "",
+        "carePlanStatus": "未確認",
+        "date": "2026-11-30",
+        "serviceTicketStatus": "未確認",
+        "careSupportOffice": "あおぞら介護ステーション居宅介護支援事業所",
+        "careManager": "今村 俊一",
+        "summary": "",
+        "socialWorker": "",
+        "id": "1796027752143",
+        "attendees": "本人様、奥さま、今村CM、福祉用具 杉井",
+        "usageCategory": "介護保険レンタル",
+        "office": "鹿児島（ACG）"
       }
     ],
     "changeRecords": [
@@ -323669,49 +323688,49 @@
     "receiptCheckTarget": true,
     "attributeHistory": [
       {
+        "value": "下荒田",
         "field": "facilityName",
         "id": "hist-1796029399292-base-5sdc7",
-        "recordedAt": "2026-11-30T09:03:19.292Z",
-        "value": "下荒田",
+        "effectiveFrom": "",
         "note": "記録開始前の値",
-        "effectiveFrom": ""
+        "recordedAt": "2026-11-30T09:03:19.292Z"
       },
       {
         "id": "hist-1796029399292-dhoke",
-        "recordedAt": "2026-11-30T09:03:19.292Z",
         "value": "ー",
         "field": "facilityName",
+        "recordedAt": "2026-11-30T09:03:19.292Z",
         "effectiveFrom": "2026-11-30"
       },
       {
-        "note": "記録開始前の値",
-        "id": "hist-1796029403098-base-w32kn",
-        "recordedAt": "2026-11-30T09:03:23.098Z",
-        "effectiveFrom": "",
         "field": "location",
-        "value": "笹貫"
+        "recordedAt": "2026-11-30T09:03:23.098Z",
+        "value": "笹貫",
+        "note": "記録開始前の値",
+        "effectiveFrom": "",
+        "id": "hist-1796029403098-base-w32kn"
       },
       {
-        "effectiveFrom": "2026-11-30",
         "value": "自宅",
         "field": "location",
         "recordedAt": "2026-11-30T09:03:23.098Z",
-        "id": "hist-1796029403098-ooqo6"
+        "id": "hist-1796029403098-ooqo6",
+        "effectiveFrom": "2026-11-30"
       },
       {
         "id": "hist-1796186671942-base-squgu",
-        "field": "receiptCheckTarget",
         "value": "自動判定",
+        "field": "receiptCheckTarget",
         "effectiveFrom": "",
-        "recordedAt": "2026-12-02T04:44:31.942Z",
-        "note": "記録開始前の値"
+        "note": "記録開始前の値",
+        "recordedAt": "2026-12-02T04:44:31.942Z"
       },
       {
-        "id": "hist-1796186671942-irbts",
-        "field": "receiptCheckTarget",
         "value": "対象",
         "effectiveFrom": "2026-11-30",
-        "recordedAt": "2026-12-02T04:44:31.942Z"
+        "recordedAt": "2026-12-02T04:44:31.942Z",
+        "field": "receiptCheckTarget",
+        "id": "hist-1796186671942-irbts"
       }
     ]
   },
@@ -375522,24 +375541,6 @@
     ],
     "changeRecords": [
       {
-        "id": "1796111840772",
-        "recordDate": "2026-12-01",
-        "office": "福岡（Lichi）",
-        "infoType": "変更あり",
-        "recorder": "杉井 宣太",
-        "usageCategory": "介護保険レンタル",
-        "billingStartDateNew": "",
-        "billingStopDateCancel": "",
-        "billingStopDateHospital": "",
-        "wholesalerStopContactStatus": "未対応",
-        "billingStartDateDischarge": "",
-        "wholesalerResumeContactStatus": "未対応",
-        "demoStartDate": "",
-        "demoEndDate": "",
-        "note": "担当者会議 参加できず。\n徘徊センサー 引き上げ\n11月１０で 半月分。 計画書 文章 未作成",
-        "reminder": "なし"
-      },
-      {
         "id": "kintone-197-movein-1085",
         "recordDate": "2026-02-01",
         "office": "鹿児島（ACG）",
@@ -375583,6 +375584,24 @@
         "wholesalerResumeContactStatus": "未対応",
         "usageCategory": "介護保険レンタル",
         "note": "kintoneアプリID 184から自動連携（レコード番号: 1009）"
+      },
+      {
+        "id": "1796111840772",
+        "recordDate": "2026-12-01",
+        "office": "福岡（Lichi）",
+        "infoType": "変更あり",
+        "recorder": "杉井 宣太",
+        "usageCategory": "介護保険レンタル",
+        "billingStartDateNew": "",
+        "billingStopDateCancel": "",
+        "billingStopDateHospital": "",
+        "wholesalerStopContactStatus": "未対応",
+        "billingStartDateDischarge": "",
+        "wholesalerResumeContactStatus": "未対応",
+        "demoStartDate": "",
+        "demoEndDate": "",
+        "note": "担当者会議 参加できず。\n徘徊センサー 引き上げ\n11月１０で 半月分。 計画書 文章 未作成",
+        "reminder": "なし"
       }
     ],
     "plannedEquipment": [],
@@ -376711,24 +376730,6 @@
     "meetings": [],
     "changeRecords": [
       {
-        "id": "1796171119704",
-        "recordDate": "2026-12-02",
-        "office": "鹿児島（ACG）",
-        "infoType": "解約",
-        "recorder": "栄",
-        "usageCategory": "介護保険レンタル",
-        "billingStartDateNew": "",
-        "billingStopDateCancel": "2026-11-30",
-        "billingStopDateHospital": "",
-        "wholesalerStopContactStatus": "未対応",
-        "billingStartDateDischarge": "",
-        "wholesalerResumeContactStatus": "未対応",
-        "demoStartDate": "",
-        "demoEndDate": "",
-        "note": "他施設へ転居、解約",
-        "reminder": "なし"
-      },
-      {
         "id": "kintone-197-movein-1069",
         "recordDate": "2026-01-24",
         "office": "鹿児島（ACG）",
@@ -376804,6 +376805,39 @@
         "note": "kintoneアプリID 184から自動連携（レコード番号: 838）"
       },
       {
+        "id": "kintone-197-moveout-1069",
+        "recordDate": "2026-12-30",
+        "office": "鹿児島（ACG）",
+        "infoType": "施設入居解約",
+        "recorder": "kintone自動連携",
+        "billingStartDateNew": "",
+        "billingStopDateCancel": "2026-12-30",
+        "billingStopDateHospital": "",
+        "wholesalerStopContactStatus": "未対応",
+        "billingStartDateDischarge": "",
+        "wholesalerResumeContactStatus": "未対応",
+        "usageCategory": "介護保険レンタル",
+        "note": "kintoneアプリID 197から自動連携（レコード番号: 1069）"
+      },
+      {
+        "id": "1796171119704",
+        "recordDate": "2026-12-02",
+        "office": "鹿児島（ACG）",
+        "infoType": "解約",
+        "recorder": "栄",
+        "usageCategory": "介護保険レンタル",
+        "billingStartDateNew": "",
+        "billingStopDateCancel": "2026-11-30",
+        "billingStopDateHospital": "",
+        "wholesalerStopContactStatus": "未対応",
+        "billingStartDateDischarge": "",
+        "wholesalerResumeContactStatus": "未対応",
+        "demoStartDate": "",
+        "demoEndDate": "",
+        "note": "他施設へ転居、解約",
+        "reminder": "なし"
+      },
+      {
         "note": "床ずれ防止用具のマットレス 納品 \n2026年7月9日納品 利用状況 未確認 ",
         "demoStartDate": "2026-07-09",
         "usageCategory": "介護保険レンタル",
@@ -376834,21 +376868,6 @@
         "usageCategory": "介護保険レンタル",
         "wholesalerResumeContactStatus": "未対応",
         "infoType": "その他"
-      },
-      {
-        "id": "kintone-197-moveout-1069",
-        "recordDate": "2026-12-30",
-        "office": "鹿児島（ACG）",
-        "infoType": "施設入居解約",
-        "recorder": "kintone自動連携",
-        "billingStartDateNew": "",
-        "billingStopDateCancel": "2026-12-30",
-        "billingStopDateHospital": "",
-        "wholesalerStopContactStatus": "未対応",
-        "billingStartDateDischarge": "",
-        "wholesalerResumeContactStatus": "未対応",
-        "usageCategory": "介護保険レンタル",
-        "note": "kintoneアプリID 197から自動連携（レコード番号: 1069）"
       }
     ],
     "plannedEquipment": [],
@@ -382717,6 +382736,36 @@
         "wholesalerResumeContactStatus": "未対応",
         "usageCategory": "介護保険レンタル",
         "note": "kintoneアプリID 197から自動連携（レコード番号: 1075）"
+      },
+      {
+        "id": "kintone-184-hospitalization-1036",
+        "recordDate": "2026-12-03",
+        "office": "鹿児島（ACG）",
+        "infoType": "入院（サービス停止）",
+        "recorder": "kintone自動連携",
+        "billingStartDateNew": "",
+        "billingStopDateCancel": "",
+        "billingStopDateHospital": "2026-12-03",
+        "wholesalerStopContactStatus": "未対応",
+        "billingStartDateDischarge": "",
+        "wholesalerResumeContactStatus": "未対応",
+        "usageCategory": "介護保険レンタル",
+        "note": "kintoneアプリID 184から自動連携（レコード番号: 1036）"
+      },
+      {
+        "id": "kintone-184-discharge-1036",
+        "recordDate": "9999-12-31",
+        "office": "鹿児島（ACG）",
+        "infoType": "退院（サービス開始）",
+        "recorder": "kintone自動連携",
+        "billingStartDateNew": "",
+        "billingStopDateCancel": "",
+        "billingStopDateHospital": "",
+        "wholesalerStopContactStatus": "未対応",
+        "billingStartDateDischarge": "9999-12-31",
+        "wholesalerResumeContactStatus": "未対応",
+        "usageCategory": "介護保険レンタル",
+        "note": "kintoneアプリID 184から自動連携（レコード番号: 1036）"
       }
     ],
     "plannedEquipment": [],
@@ -386426,7 +386475,7 @@
     "copayRate": "1割",
     "insuranceCardStatus": "未確認",
     "burdenProportionCertificateStatus": "未確認",
-    "currentStatus": "施設入居中",
+    "currentStatus": "在宅",
     "paymentType": "非生保",
     "billingCategory": "",
     "kaipokeRegistrationStatus": "未登録",
@@ -386558,6 +386607,21 @@
         "note": "kintoneアプリID 184から自動連携（レコード番号: 971）"
       },
       {
+        "id": "kintone-197-moveout-1145",
+        "recordDate": "2026-12-02",
+        "office": "鹿児島（ACG）",
+        "infoType": "施設入居解約",
+        "recorder": "kintone自動連携",
+        "billingStartDateNew": "",
+        "billingStopDateCancel": "2026-12-02",
+        "billingStopDateHospital": "",
+        "wholesalerStopContactStatus": "未対応",
+        "billingStartDateDischarge": "",
+        "wholesalerResumeContactStatus": "未対応",
+        "usageCategory": "介護保険レンタル",
+        "note": "kintoneアプリID 197から自動連携（レコード番号: 1145）"
+      },
+      {
         "recorder": "栄",
         "billingStartDateNew": "",
         "note": "車いす機種変更、歩行器終了",
@@ -386590,21 +386654,6 @@
         "demoStartDate": "2026-09-07",
         "billingStopDateHospital": "",
         "recordDate": "2026-09-03"
-      },
-      {
-        "id": "kintone-197-moveout-1145",
-        "recordDate": "2026-12-02",
-        "office": "鹿児島（ACG）",
-        "infoType": "施設入居解約",
-        "recorder": "kintone自動連携",
-        "billingStartDateNew": "",
-        "billingStopDateCancel": "2026-12-02",
-        "billingStopDateHospital": "",
-        "wholesalerStopContactStatus": "未対応",
-        "billingStartDateDischarge": "",
-        "wholesalerResumeContactStatus": "未対応",
-        "usageCategory": "介護保険レンタル",
-        "note": "kintoneアプリID 197から自動連携（レコード番号: 1145）"
       }
     ],
     "plannedEquipment": [],
@@ -390786,9 +390835,9 @@
     "kaipokeRegistrationStatus": "登録済",
     "insuranceNumber": "",
     "keyPerson": {
-      "contact": "",
+      "name": "",
       "relationship": "",
-      "name": ""
+      "contact": ""
     },
     "careSupportOffice": "あおぞら介護ステーション福岡居宅介護支援事業所",
     "careManager": "三樹 佳孝",
@@ -390797,26 +390846,62 @@
     "isWelfareEquipmentUser": true,
     "meetings": [
       {
-        "careManager": "三樹 佳孝",
-        "date": "2026-10-30",
-        "office": "鹿児島（ACG）",
-        "serviceTicketStatus": "未確認",
-        "content": "認定更新　2以下の場合には例外給付申請予定　月遅れ請求\n自分でできる事は自分で行う。息子様と一緒に買物にも出かけている\n食欲もあり体調変化はない、デイは週5回から週4回へ、入浴拒否なし、皮膚状態が悪く軟膏塗布、\n特殊寝台及び付属品を利用することで、身体に負担のない寝姿勢を確保することができ、起き上がりから離床までを転倒なく行えるようにする。",
-        "carePlanStatus": "未確認",
-        "reminder": "なし",
-        "summary": "",
-        "usageCategory": "介護保険レンタル",
-        "careSupportOffice": "あおぞら介護ステーション福岡居宅介護支援事業所",
-        "hospital": "",
-        "socialWorker": "",
         "attendees": "ご本人様、田中デイ管理者、あおぞら三樹CM、あおぞら訪問介護大西様",
-        "id": "1793345311288",
-        "recorder": "栄",
+        "socialWorker": "",
+        "content": "認定更新　2以下の場合には例外給付申請予定　月遅れ請求\n自分でできる事は自分で行う。息子様と一緒に買物にも出かけている\n食欲もあり体調変化はない、デイは週5回から週4回へ、入浴拒否なし、皮膚状態が悪く軟膏塗布、\n特殊寝台及び付属品を利用することで、身体に負担のない寝姿勢を確保することができ、起き上がりから離床までを転倒なく行えるようにする。",
         "place": "あおぞら宇美",
-        "type": "担当者会議（更新）"
+        "recorder": "栄",
+        "summary": "",
+        "careManager": "三樹 佳孝",
+        "id": "1793345311288",
+        "type": "担当者会議（更新）",
+        "hospital": "",
+        "date": "2026-10-30",
+        "serviceTicketStatus": "未確認",
+        "careSupportOffice": "あおぞら介護ステーション福岡居宅介護支援事業所",
+        "usageCategory": "介護保険レンタル",
+        "reminder": "なし",
+        "office": "鹿児島（ACG）",
+        "carePlanStatus": "未確認"
       }
     ],
     "changeRecords": [
+      {
+        "id": "1796275946872",
+        "recordDate": "2026-12-03",
+        "office": "福岡（Lichi）",
+        "infoType": "変更あり",
+        "recorder": "栄",
+        "usageCategory": "自費レンタル",
+        "billingStartDateNew": "",
+        "billingStopDateCancel": "",
+        "billingStopDateHospital": "",
+        "wholesalerStopContactStatus": "未対応",
+        "billingStartDateDischarge": "",
+        "wholesalerResumeContactStatus": "未対応",
+        "demoStartDate": "",
+        "demoEndDate": "",
+        "note": "11月1日から自費レンタルへ移行",
+        "reminder": "なし"
+      },
+      {
+        "id": "1796275883459",
+        "recordDate": "2026-12-03",
+        "office": "福岡（Lichi）",
+        "infoType": "変更あり",
+        "recorder": "栄",
+        "usageCategory": "介護保険レンタル",
+        "billingStartDateNew": "",
+        "billingStopDateCancel": "",
+        "billingStopDateHospital": "",
+        "wholesalerStopContactStatus": "未対応",
+        "billingStartDateDischarge": "",
+        "wholesalerResumeContactStatus": "未対応",
+        "demoStartDate": "",
+        "demoEndDate": "",
+        "note": "更新結果が出て10月31日付、介護保険レンタル終了",
+        "reminder": "なし"
+      },
       {
         "id": "kintone-197-movein-1112",
         "recordDate": "2026-02-20",
@@ -391336,6 +391421,21 @@
         "note": "kintoneアプリID 197から自動連携（レコード番号: 1165）"
       },
       {
+        "id": "kintone-197-moveout-1165",
+        "recordDate": "2026-12-20",
+        "office": "鹿児島（ACG）",
+        "infoType": "施設入居解約",
+        "recorder": "kintone自動連携",
+        "billingStartDateNew": "",
+        "billingStopDateCancel": "2026-12-20",
+        "billingStopDateHospital": "",
+        "wholesalerStopContactStatus": "未対応",
+        "billingStartDateDischarge": "",
+        "wholesalerResumeContactStatus": "未対応",
+        "usageCategory": "介護保険レンタル",
+        "note": "kintoneアプリID 197から自動連携（レコード番号: 1165）"
+      },
+      {
         "billingStartDateDischarge": "",
         "recordDate": "2026-07-18",
         "billingStopDateHospital": "",
@@ -391385,21 +391485,6 @@
         "wholesalerResumeContactStatus": "未対応",
         "note": "床ずれ防止用具マットレスデモ",
         "billingStartDateNew": ""
-      },
-      {
-        "id": "kintone-197-moveout-1165",
-        "recordDate": "2026-12-20",
-        "office": "鹿児島（ACG）",
-        "infoType": "施設入居解約",
-        "recorder": "kintone自動連携",
-        "billingStartDateNew": "",
-        "billingStopDateCancel": "2026-12-20",
-        "billingStopDateHospital": "",
-        "wholesalerStopContactStatus": "未対応",
-        "billingStartDateDischarge": "",
-        "wholesalerResumeContactStatus": "未対応",
-        "usageCategory": "介護保険レンタル",
-        "note": "kintoneアプリID 197から自動連携（レコード番号: 1165）"
       }
     ],
     "plannedEquipment": [],
@@ -408638,8 +408723,8 @@
     "insuranceNumber": "",
     "keyPerson": {
       "contact": "",
-      "name": "",
-      "relationship": ""
+      "relationship": "",
+      "name": ""
     },
     "careSupportOffice": "道しるべ",
     "careManager": "宇野CM",
@@ -408648,67 +408733,67 @@
     "isWelfareEquipmentUser": true,
     "meetings": [
       {
-        "content": "要介護１から要介護３に区分変更\n施設\n慣れてこられた様子です \n不穏はほど無いです多少はあります。\n薬局\n認知機能 転倒リスク 観察しながら薬の支援行っていきます\n服薬は施設管理で配薬している。持ってきますので飲んでください。\n看護\n看護は週１回、週２回のリハ左膝が痛みアルようなのでリハしていきましょう。\n福祉用具\n要介護３のため特殊寝台は介護保険に行こう。\n杖の追加。\nCM\n在宅にいたときよりも認知面が下がった様子です。\n",
-        "socialWorker": "",
-        "serviceTicketStatus": "未確認",
-        "carePlanStatus": "未確認",
-        "hospital": "",
-        "summary": "",
-        "usageCategory": "介護保険レンタル",
-        "attendees": "",
-        "office": "鹿児島（ACG）",
-        "careSupportOffice": "道しるべ",
-        "place": "",
-        "careManager": "宇野CM",
-        "id": "1782104985949",
-        "reminder": "なし",
         "type": "担当者会議（更新）",
+        "attendees": "",
+        "reminder": "なし",
+        "serviceTicketStatus": "未確認",
+        "recorder": "杉井 宣太",
+        "hospital": "",
+        "usageCategory": "介護保険レンタル",
+        "careSupportOffice": "道しるべ",
+        "carePlanStatus": "未確認",
+        "office": "鹿児島（ACG）",
+        "careManager": "宇野CM",
+        "content": "要介護１から要介護３に区分変更\n施設\n慣れてこられた様子です \n不穏はほど無いです多少はあります。\n薬局\n認知機能 転倒リスク 観察しながら薬の支援行っていきます\n服薬は施設管理で配薬している。持ってきますので飲んでください。\n看護\n看護は週１回、週２回のリハ左膝が痛みアルようなのでリハしていきましょう。\n福祉用具\n要介護３のため特殊寝台は介護保険に行こう。\n杖の追加。\nCM\n在宅にいたときよりも認知面が下がった様子です。\n",
+        "place": "",
+        "summary": "",
+        "socialWorker": "",
         "date": "2026-06-22",
-        "recorder": "杉井 宣太"
+        "id": "1782104985949"
       },
       {
-        "place": "あおぞら田村2026",
-        "usageCategory": "介護保険レンタル",
-        "socialWorker": "",
+        "hospital": "",
+        "recorder": "栄",
+        "attendees": "ご本人様、娘様、ケアマネ",
+        "content": "特殊寝台自費、歩行器介護保険",
+        "summary": "",
         "reminder": "なし",
+        "socialWorker": "",
+        "place": "あおぞら田村2026",
+        "date": "2026-05-13",
         "office": "鹿児島（ACG）",
+        "type": "担当者会議（新規）",
+        "usageCategory": "介護保険レンタル",
         "careSupportOffice": "福西会ケアプランセンター",
+        "carePlanStatus": "確認済",
         "id": "1778638083655",
         "serviceTicketStatus": "未確認",
-        "recorder": "栄",
-        "careManager": "宇野CM",
-        "attendees": "ご本人様、娘様、ケアマネ",
-        "hospital": "",
-        "type": "担当者会議（新規）",
-        "content": "特殊寝台自費、歩行器介護保険",
-        "date": "2026-05-13",
-        "carePlanStatus": "確認済",
-        "summary": ""
+        "careManager": "宇野CM"
       },
       {
-        "reminder": "なし",
-        "careManager": "",
-        "serviceTicketStatus": "未確認",
-        "recorder": "栄",
-        "socialWorker": "",
-        "place": "",
-        "carePlanStatus": "未確認",
-        "date": "2026-05-01",
-        "type": "カンファレンス時",
-        "office": "鹿児島（ACG）",
-        "content": "要介護１\n長谷川式23点だが認知機能低下あり。\n歩行器はっぴー利用中。短い距離は、独歩可、たちあっぷ、ベスポジ、❌️床センサー、\n食事はセッティング、排泄見守り、ポータブルトイレ使用、シャワー浴、頻尿（1日26回）、アレルギー明太子、アルコール消毒で赤み、1400キロカロリー、軟飯、減塩6ｇ、10割摂取、排便コントロールなし、",
-        "attendees": "今村管理者",
         "usageCategory": "介護保険レンタル",
-        "id": "1777613538360",
         "summary": "",
+        "content": "要介護１\n長谷川式23点だが認知機能低下あり。\n歩行器はっぴー利用中。短い距離は、独歩可、たちあっぷ、ベスポジ、❌️床センサー、\n食事はセッティング、排泄見守り、ポータブルトイレ使用、シャワー浴、頻尿（1日26回）、アレルギー明太子、アルコール消毒で赤み、1400キロカロリー、軟飯、減塩6ｇ、10割摂取、排便コントロールなし、",
+        "serviceTicketStatus": "未確認",
+        "careManager": "",
+        "place": "",
+        "type": "カンファレンス時",
+        "socialWorker": "",
         "careSupportOffice": "",
-        "hospital": ""
+        "reminder": "なし",
+        "date": "2026-05-01",
+        "id": "1777613538360",
+        "office": "鹿児島（ACG）",
+        "hospital": "",
+        "recorder": "栄",
+        "attendees": "今村管理者",
+        "carePlanStatus": "未確認"
       }
     ],
     "changeRecords": [
       {
-        "id": "1796192966984",
-        "recordDate": "2026-12-02",
+        "id": "1796257989463",
+        "recordDate": "2026-12-03",
         "office": "鹿児島（ACG）",
         "infoType": "デモ",
         "recorder": "栄",
@@ -408721,8 +408806,8 @@
         "wholesalerResumeContactStatus": "未対応",
         "demoStartDate": "2026-12-03",
         "demoEndDate": "",
-        "note": "車いす、歩行器デモ",
-        "reminder": "あり"
+        "note": "車いす、歩行器",
+        "reminder": "なし"
       },
       {
         "id": "kintone-197-movein-1254",
@@ -408918,19 +409003,19 @@
     "attributeHistory": [
       {
         "note": "記録開始前の値",
-        "field": "careLevel",
-        "recordedAt": "2026-06-24T01:09:53.647Z",
-        "value": "要介護1",
         "id": "hist-1782263393647-base-r5ypl",
-        "effectiveFrom": ""
+        "field": "careLevel",
+        "value": "要介護1",
+        "effectiveFrom": "",
+        "recordedAt": "2026-06-24T01:09:53.647Z"
       },
       {
-        "note": "認定更新 区分変更。",
         "id": "hist-1782263393647-httoo",
-        "effectiveFrom": "2026-07-01",
-        "recordedAt": "2026-06-24T01:09:53.647Z",
         "field": "careLevel",
-        "value": "要介護3"
+        "value": "要介護3",
+        "note": "認定更新 区分変更。",
+        "recordedAt": "2026-06-24T01:09:53.647Z",
+        "effectiveFrom": "2026-07-01"
       }
     ]
   },
@@ -413008,7 +413093,7 @@
       },
       {
         "id": "kintone-184-discharge-1029",
-        "recordDate": "9999-12-31",
+        "recordDate": "2026-12-03",
         "office": "鹿児島（ACG）",
         "infoType": "退院（サービス開始）",
         "recorder": "kintone自動連携",
@@ -413016,7 +413101,7 @@
         "billingStopDateCancel": "",
         "billingStopDateHospital": "",
         "wholesalerStopContactStatus": "未対応",
-        "billingStartDateDischarge": "9999-12-31",
+        "billingStartDateDischarge": "2026-12-03",
         "wholesalerResumeContactStatus": "未対応",
         "usageCategory": "介護保険レンタル",
         "note": "kintoneアプリID 184から自動連携（レコード番号: 1029）"
@@ -413089,6 +413174,36 @@
         "id": "1778494184015",
         "usageCategory": "介護保険レンタル",
         "demoStartDate": ""
+      },
+      {
+        "id": "kintone-184-hospitalization-1037",
+        "recordDate": "2026-11-30",
+        "office": "鹿児島（ACG）",
+        "infoType": "入院（サービス停止）",
+        "recorder": "kintone自動連携",
+        "billingStartDateNew": "",
+        "billingStopDateCancel": "",
+        "billingStopDateHospital": "2026-11-30",
+        "wholesalerStopContactStatus": "未対応",
+        "billingStartDateDischarge": "",
+        "wholesalerResumeContactStatus": "未対応",
+        "usageCategory": "介護保険レンタル",
+        "note": "kintoneアプリID 184から自動連携（レコード番号: 1037）"
+      },
+      {
+        "id": "kintone-184-discharge-1037",
+        "recordDate": "2026-12-03",
+        "office": "鹿児島（ACG）",
+        "infoType": "退院（サービス開始）",
+        "recorder": "kintone自動連携",
+        "billingStartDateNew": "",
+        "billingStopDateCancel": "",
+        "billingStopDateHospital": "",
+        "wholesalerStopContactStatus": "未対応",
+        "billingStartDateDischarge": "2026-12-03",
+        "wholesalerResumeContactStatus": "未対応",
+        "usageCategory": "介護保険レンタル",
+        "note": "kintoneアプリID 184から自動連携（レコード番号: 1037）"
       }
     ],
     "plannedEquipment": [],
@@ -426509,6 +426624,21 @@
         "wholesalerResumeContactStatus": "未対応",
         "usageCategory": "介護保険レンタル",
         "note": "kintoneアプリID 184から自動連携（レコード番号: 955）"
+      },
+      {
+        "id": "kintone-197-moveout-1336",
+        "recordDate": "2026-12-17",
+        "office": "鹿児島（ACG）",
+        "infoType": "施設入居解約",
+        "recorder": "kintone自動連携",
+        "billingStartDateNew": "",
+        "billingStopDateCancel": "2026-12-17",
+        "billingStopDateHospital": "",
+        "wholesalerStopContactStatus": "未対応",
+        "billingStartDateDischarge": "",
+        "wholesalerResumeContactStatus": "未対応",
+        "usageCategory": "介護保険レンタル",
+        "note": "kintoneアプリID 197から自動連携（レコード番号: 1336）"
       }
     ],
     "plannedEquipment": [],
@@ -451800,6 +451930,21 @@
     ],
     "changeRecords": [
       {
+        "id": "kintone-197-movein-1486",
+        "recordDate": "2026-11-30",
+        "office": "鹿児島（ACG）",
+        "infoType": "施設入居新規",
+        "recorder": "kintone自動連携",
+        "billingStartDateNew": "2026-11-30",
+        "billingStopDateCancel": "",
+        "billingStopDateHospital": "",
+        "wholesalerStopContactStatus": "未対応",
+        "billingStartDateDischarge": "",
+        "wholesalerResumeContactStatus": "未対応",
+        "usageCategory": "介護保険レンタル",
+        "note": "kintoneアプリID 197から自動連携（レコード番号: 1486）"
+      },
+      {
         "id": "1796003562845",
         "recordDate": "2026-11-30",
         "office": "鹿児島（ACG）",
@@ -451816,21 +451961,6 @@
         "demoEndDate": "",
         "note": "",
         "reminder": "なし"
-      },
-      {
-        "id": "kintone-197-movein-1486",
-        "recordDate": "2026-11-30",
-        "office": "鹿児島（ACG）",
-        "infoType": "施設入居新規",
-        "recorder": "kintone自動連携",
-        "billingStartDateNew": "2026-11-30",
-        "billingStopDateCancel": "",
-        "billingStopDateHospital": "",
-        "wholesalerStopContactStatus": "未対応",
-        "billingStartDateDischarge": "",
-        "wholesalerResumeContactStatus": "未対応",
-        "usageCategory": "介護保険レンタル",
-        "note": "kintoneアプリID 197から自動連携（レコード番号: 1486）"
       }
     ],
     "plannedEquipment": [],
@@ -452214,14 +452344,14 @@
     "insuranceCardStatus": "",
     "burdenProportionCertificateStatus": "",
     "currentStatus": "施設入居中",
-    "paymentType": "非生保",
+    "paymentType": "生保",
     "billingCategory": "",
     "kaipokeRegistrationStatus": "未登録",
     "insuranceNumber": "",
     "keyPerson": {
+      "relationship": "",
       "name": "",
-      "contact": "",
-      "relationship": ""
+      "contact": ""
     },
     "careSupportOffice": "あおぞら介護ステーション福岡居宅介護支援事業所",
     "careManager": "東野CM",
@@ -452230,42 +452360,42 @@
     "isWelfareEquipmentUser": true,
     "meetings": [
       {
-        "reminder": "なし",
-        "summary": "",
-        "carePlanStatus": "未確認",
-        "careSupportOffice": "あおぞら介護ステーション福岡居宅介護支援事業所",
-        "type": "担当者会議（新規）",
-        "date": "2026-10-22",
-        "content": "生活環境に支援が必要\n課題: 脳梗塞後遺症による歩行時のふらつき・転倒リスク、アルツハイマー型認知症および自発性低下に伴う生活全般への声掛け・介助の必要性、てんかんや持病の服薬・健康管理。\n方針: 多職種および主治医・薬剤師と連携し、訪問看護・介護・通所介護や特殊寝台（電動ベッド等）を活用。安全な移動・排泄・入浴支援と服薬管理体制を整備し、自立動作を生かしつつ安心できる生活の定着を図る。\n福祉用具貸与:\nあおぞらケアテクノロジー福岡（特殊寝台「ミオレットIII」およびマットレス「エバーフィットC3」）。\n転落転倒なく特殊寝台を利用していただく付属品での身体の挟み込みに対しての注意事項を共有する。\n今後の身体状況に適した福祉用具の選定提案を行っていく事を共有。",
-        "id": "1792634975260",
-        "socialWorker": "",
         "office": "鹿児島（ACG）",
-        "hospital": "",
-        "usageCategory": "介護保険レンタル",
-        "serviceTicketStatus": "未確認",
-        "place": "",
-        "careManager": "東野CM",
+        "content": "生活環境に支援が必要\n課題: 脳梗塞後遺症による歩行時のふらつき・転倒リスク、アルツハイマー型認知症および自発性低下に伴う生活全般への声掛け・介助の必要性、てんかんや持病の服薬・健康管理。\n方針: 多職種および主治医・薬剤師と連携し、訪問看護・介護・通所介護や特殊寝台（電動ベッド等）を活用。安全な移動・排泄・入浴支援と服薬管理体制を整備し、自立動作を生かしつつ安心できる生活の定着を図る。\n福祉用具貸与:\nあおぞらケアテクノロジー福岡（特殊寝台「ミオレットIII」およびマットレス「エバーフィットC3」）。\n転落転倒なく特殊寝台を利用していただく付属品での身体の挟み込みに対しての注意事項を共有する。\n今後の身体状況に適した福祉用具の選定提案を行っていく事を共有。",
         "recorder": "",
-        "attendees": "ご本人様、姪御様、奥村クリニック看護師、あおぞら居宅東野CM、あおぞら野芥花岡施設長"
+        "socialWorker": "",
+        "date": "2026-10-22",
+        "hospital": "",
+        "place": "",
+        "usageCategory": "介護保険レンタル",
+        "carePlanStatus": "未確認",
+        "reminder": "なし",
+        "careManager": "東野CM",
+        "id": "1792634975260",
+        "type": "担当者会議（新規）",
+        "serviceTicketStatus": "未確認",
+        "careSupportOffice": "あおぞら介護ステーション福岡居宅介護支援事業所",
+        "attendees": "ご本人様、姪御様、奥村クリニック看護師、あおぞら居宅東野CM、あおぞら野芥花岡施設長",
+        "summary": ""
       },
       {
-        "attendees": "",
-        "place": "鳥飼老健",
-        "hospital": "",
         "careManager": "東野CM",
-        "summary": "",
-        "recorder": "栄",
-        "usageCategory": "介護保険レンタル",
-        "office": "鹿児島（ACG）",
-        "content": "失禁あり、夜間オムツ使用、日中はテレビをみて過ごす\n常食、自助具不必要、入歯なし、寝返りできる、\nアルツハイマー型認知症　てんかん　脳梗塞\n薬管理は老健、飲み込みまで確認、\n※特殊寝台（2モーター）、マットレス（通常タイプ）",
+        "attendees": "",
         "carePlanStatus": "未確認",
-        "date": "2026-10-14",
-        "type": "カンファレンス時",
-        "reminder": "なし",
-        "socialWorker": "",
+        "careSupportOffice": "あおぞら介護ステーション福岡居宅介護支援事業所",
+        "place": "鳥飼老健",
+        "content": "失禁あり、夜間オムツ使用、日中はテレビをみて過ごす\n常食、自助具不必要、入歯なし、寝返りできる、\nアルツハイマー型認知症　てんかん　脳梗塞\n薬管理は老健、飲み込みまで確認、\n※特殊寝台（2モーター）、マットレス（通常タイプ）",
         "id": "1791939880171",
-        "serviceTicketStatus": "未確認",
-        "careSupportOffice": "あおぞら介護ステーション福岡居宅介護支援事業所"
+        "reminder": "なし",
+        "type": "カンファレンス時",
+        "date": "2026-10-14",
+        "hospital": "",
+        "summary": "",
+        "socialWorker": "",
+        "recorder": "栄",
+        "office": "鹿児島（ACG）",
+        "usageCategory": "介護保険レンタル",
+        "serviceTicketStatus": "未確認"
       }
     ],
     "changeRecords": [
@@ -452283,6 +452413,24 @@
         "wholesalerResumeContactStatus": "未対応",
         "usageCategory": "介護保険レンタル",
         "note": "kintoneアプリID 197から自動連携（レコード番号: 1438）"
+      },
+      {
+        "infoType": "新規",
+        "reminder": "なし",
+        "office": "福岡（Lichi）",
+        "billingStopDateHospital": "",
+        "recordDate": "2026-12-03",
+        "billingStartDateNew": "2026-10-23",
+        "recorder": "栄",
+        "demoStartDate": "",
+        "billingStopDateCancel": "",
+        "demoEndDate": "",
+        "wholesalerStopContactStatus": "未対応",
+        "note": "",
+        "id": "1796260813995",
+        "usageCategory": "介護保険レンタル",
+        "billingStartDateDischarge": "",
+        "wholesalerResumeContactStatus": "未対応"
       }
     ],
     "plannedEquipment": [],
@@ -452322,36 +452470,67 @@
     "salesRecords": [],
     "location": "",
     "insuranceRentalBillingTotal": 4250,
+    "receiptCheckTarget": true,
     "attributeHistory": [
       {
-        "value": "ー",
-        "field": "facilityName",
-        "effectiveFrom": "",
-        "note": "記録開始前の値",
         "recordedAt": "2026-10-28T00:24:27.560Z",
-        "id": "hist-1793147067560-base-nhf7b"
+        "id": "hist-1793147067560-base-nhf7b",
+        "value": "ー",
+        "note": "記録開始前の値",
+        "field": "facilityName",
+        "effectiveFrom": ""
       },
       {
         "value": "野芥",
-        "effectiveFrom": "2026-10-28",
         "recordedAt": "2026-10-28T00:24:27.560Z",
         "field": "facilityName",
-        "id": "hist-1793147067560-fwver"
+        "id": "hist-1793147067560-fwver",
+        "effectiveFrom": "2026-10-28"
       },
       {
         "id": "hist-1793147100010-base-18igb",
         "note": "記録開始前の値",
+        "effectiveFrom": "",
         "recordedAt": "2026-10-28T00:25:00.010Z",
         "field": "roomNumber",
-        "effectiveFrom": "",
         "value": "ー"
       },
       {
-        "recordedAt": "2026-10-28T00:25:00.010Z",
-        "effectiveFrom": "2026-10-28",
-        "value": "226",
         "id": "hist-1793147100010-8jzir",
-        "field": "roomNumber"
+        "field": "roomNumber",
+        "recordedAt": "2026-10-28T00:25:00.010Z",
+        "value": "226",
+        "effectiveFrom": "2026-10-28"
+      },
+      {
+        "id": "hist-1796279131266-base-7pocc",
+        "field": "receiptCheckTarget",
+        "value": "自動判定",
+        "effectiveFrom": "",
+        "recordedAt": "2026-12-03T06:25:31.266Z",
+        "note": "記録開始前の値"
+      },
+      {
+        "id": "hist-1796279131266-a4uzz",
+        "field": "receiptCheckTarget",
+        "value": "対象",
+        "effectiveFrom": "2026-10-23",
+        "recordedAt": "2026-12-03T06:25:31.266Z"
+      },
+      {
+        "id": "hist-1796279147137-base-fcmjr",
+        "field": "paymentType",
+        "value": "非生保",
+        "effectiveFrom": "",
+        "recordedAt": "2026-12-03T06:25:47.137Z",
+        "note": "記録開始前の値"
+      },
+      {
+        "id": "hist-1796279147137-s4hbu",
+        "field": "paymentType",
+        "value": "生保",
+        "effectiveFrom": "2026-10-23",
+        "recordedAt": "2026-12-03T06:25:47.137Z"
       }
     ]
   },
@@ -453110,24 +453289,6 @@
         "note": "kintoneアプリID 197から自動連携（レコード番号: 1458）"
       },
       {
-        "wholesalerResumeContactStatus": "未対応",
-        "usageCategory": "介護保険レンタル",
-        "infoType": "新規",
-        "demoEndDate": "",
-        "billingStopDateCancel": "",
-        "wholesalerStopContactStatus": "未対応",
-        "note": "",
-        "recordDate": "2026-10-26",
-        "id": "1793004629581",
-        "recorder": "栄",
-        "billingStartDateNew": "2026-10-26",
-        "office": "鹿児島（ACG）",
-        "demoStartDate": "",
-        "reminder": "なし",
-        "billingStopDateHospital": "",
-        "billingStartDateDischarge": ""
-      },
-      {
         "id": "kintone-184-hospitalization-1035",
         "recordDate": "2026-12-02",
         "office": "鹿児島（ACG）",
@@ -453156,6 +453317,24 @@
         "wholesalerResumeContactStatus": "未対応",
         "usageCategory": "介護保険レンタル",
         "note": "kintoneアプリID 184から自動連携（レコード番号: 1035）"
+      },
+      {
+        "wholesalerResumeContactStatus": "未対応",
+        "usageCategory": "介護保険レンタル",
+        "infoType": "新規",
+        "demoEndDate": "",
+        "billingStopDateCancel": "",
+        "wholesalerStopContactStatus": "未対応",
+        "note": "",
+        "recordDate": "2026-10-26",
+        "id": "1793004629581",
+        "recorder": "栄",
+        "billingStartDateNew": "2026-10-26",
+        "office": "鹿児島（ACG）",
+        "demoStartDate": "",
+        "reminder": "なし",
+        "billingStopDateHospital": "",
+        "billingStartDateDischarge": ""
       }
     ],
     "plannedEquipment": [],
@@ -457895,13 +458074,13 @@
     "nameKana": "ツダ フジコ",
     "birthDate": "1940-11-15",
     "gender": "女性",
-    "facilityName": "",
-    "roomNumber": "",
+    "facilityName": "笑苑",
+    "roomNumber": "外部デイ",
     "careLevel": "申請中",
     "copayRate": "1割",
     "insuranceCardStatus": "",
     "burdenProportionCertificateStatus": "",
-    "currentStatus": "在宅",
+    "currentStatus": "施設入居中",
     "paymentType": "非生保",
     "billingCategory": "",
     "kaipokeRegistrationStatus": "未登録",
@@ -457937,7 +458116,8 @@
     "plannedEquipment": [],
     "selectedEquipment": [],
     "startDate": "",
-    "salesRecords": []
+    "salesRecords": [],
+    "location": ""
   },
   {
     "id": "9583",
@@ -458458,14 +458638,14 @@
     "insuranceCardStatus": "",
     "burdenProportionCertificateStatus": "",
     "currentStatus": "施設入居中",
-    "paymentType": "非生保",
+    "paymentType": "生保",
     "billingCategory": "",
-    "kaipokeRegistrationStatus": "未登録",
+    "kaipokeRegistrationStatus": "登録済",
     "insuranceNumber": "",
     "keyPerson": {
-      "name": "",
       "contact": "",
-      "relationship": ""
+      "relationship": "",
+      "name": ""
     },
     "careSupportOffice": "",
     "careManager": "",
@@ -458474,23 +458654,23 @@
     "isWelfareEquipmentUser": false,
     "meetings": [
       {
-        "id": "1794382795020",
-        "usageCategory": "介護保険レンタル",
-        "socialWorker": "",
-        "recorder": "杉井 宣太",
-        "summary": "",
-        "carePlanStatus": "未確認",
-        "careManager": "",
-        "serviceTicketStatus": "未確認",
-        "office": "鹿児島（ACG）",
         "content": "生活保護。要介護２想定\n\n現在\nベッド、テーブル、ベスポジ、フレーム手すり使用貸与中。\n外部。\n杖は自分の。\n\n・ベッド ２M 右\n・マットレス\n\n施設より\n食事に関して形態⇒普通で食べれる。おかずも普通でOK\nアレルギー無し。\n耳が遠いです。\n義歯 部分義歯。\n服薬⇒朝夕 昼は飲んでいない。軟膏は無し。\nタバコは吸っていない。酒は飲んでいない。\n看護\n酸素は寝る時につける\nCM⇒変更 するあおぞら。\nデイサービスは好きじゃないです。テレビ好きです。\n自分で過ごされている。\nリハビリは今は介入無し。リハの介入相談⇒\n\n① 特殊寝台（ミオレットⅢ　2モーター/樹脂ボード）\n600単位（300単位）\n┗ TAISコード：00631-000553\n② 特殊寝台付属品（エバーフィットC3マットレス(通気)\n249単位（125単位）\n┗ TAISコード：00170-001042",
-        "type": "カンファレンス時",
-        "reminder": "なし",
-        "attendees": "外部のCMさん、施設上國料さん、看護 今里さん、福祉用具杉井 春園部長、本人様",
         "date": "2026-11-11",
-        "careSupportOffice": "",
+        "socialWorker": "",
+        "careManager": "",
+        "reminder": "なし",
+        "usageCategory": "介護保険レンタル",
+        "place": "",
+        "id": "1794382795020",
         "hospital": "",
-        "place": ""
+        "summary": "",
+        "type": "カンファレンス時",
+        "carePlanStatus": "未確認",
+        "serviceTicketStatus": "未確認",
+        "attendees": "外部のCMさん、施設上國料さん、看護 今里さん、福祉用具杉井 春園部長、本人様",
+        "office": "鹿児島（ACG）",
+        "recorder": "杉井 宣太",
+        "careSupportOffice": ""
       }
     ],
     "changeRecords": [
@@ -458515,7 +458695,39 @@
     "startDate": "",
     "salesRecords": [],
     "location": "",
-    "attributeHistory": []
+    "receiptCheckTarget": true,
+    "attributeHistory": [
+      {
+        "id": "hist-1796280299969-base-g6tov",
+        "field": "receiptCheckTarget",
+        "value": "自動判定",
+        "effectiveFrom": "",
+        "recordedAt": "2026-12-03T06:44:59.969Z",
+        "note": "記録開始前の値"
+      },
+      {
+        "id": "hist-1796280299969-ajfy6",
+        "field": "receiptCheckTarget",
+        "value": "対象",
+        "effectiveFrom": "2026-11-24",
+        "recordedAt": "2026-12-03T06:44:59.969Z"
+      },
+      {
+        "id": "hist-1796280319376-base-kyvto",
+        "field": "paymentType",
+        "value": "非生保",
+        "effectiveFrom": "",
+        "recordedAt": "2026-12-03T06:45:19.376Z",
+        "note": "記録開始前の値"
+      },
+      {
+        "id": "hist-1796280319376-4d7a3",
+        "field": "paymentType",
+        "value": "生保",
+        "effectiveFrom": "2026-11-24",
+        "recordedAt": "2026-12-03T06:45:19.376Z"
+      }
+    ]
   },
   {
     "id": "9592",
@@ -458836,14 +459048,14 @@
     "insuranceCardStatus": "",
     "burdenProportionCertificateStatus": "",
     "currentStatus": "在宅",
-    "paymentType": "非生保",
+    "paymentType": "生保",
     "billingCategory": "",
     "kaipokeRegistrationStatus": "登録済",
     "insuranceNumber": "",
     "keyPerson": {
-      "relationship": "",
+      "contact": "",
       "name": "",
-      "contact": ""
+      "relationship": ""
     },
     "careSupportOffice": "あおぞら介護ステーション福岡居宅介護支援事業所",
     "careManager": "黒岩CM",
@@ -458852,23 +459064,23 @@
     "isWelfareEquipmentUser": false,
     "meetings": [
       {
-        "careManager": "黒岩CM",
-        "carePlanStatus": "未確認",
-        "id": "1794893493357",
-        "attendees": "ご本人様、あおぞら黒岩CM、デイ小田様、",
-        "socialWorker": "",
-        "careSupportOffice": "あおぞら介護ステーション福岡居宅介護支援事業所",
-        "place": "住宅型有料老人ホームハイビスカス",
         "recorder": "栄",
-        "serviceTicketStatus": "未確認",
-        "usageCategory": "介護保険レンタル",
-        "content": "※電波状態悪く聞こえづらい、途中で画面が切れる\n独居だったが住宅型有料老人ホームへ入居、週2回通所利用、不安症、ADL自立だが不穏が強い、施設入居は早かったのでは。　\n① 手すり（ベスポジＢＰＺ基本セット 丸型ベース） 300単位（150単位）×2本 ┗ TAISコード：00254-000410\n② 手すり（ウェーブ型手すりロング BPE-300-40） 106単位（53単位）×2本 ┗ TAISコード：00254-000133\n合計：812単位 （半月合計：406単位）\n",
         "date": "2026-11-17",
-        "reminder": "なし",
-        "office": "鹿児島（ACG）",
-        "type": "担当者会議（新規）",
+        "id": "1794893493357",
+        "summary": "",
+        "carePlanStatus": "未確認",
         "hospital": "",
-        "summary": ""
+        "usageCategory": "介護保険レンタル",
+        "careSupportOffice": "あおぞら介護ステーション福岡居宅介護支援事業所",
+        "content": "※電波状態悪く聞こえづらい、途中で画面が切れる\n独居だったが住宅型有料老人ホームへ入居、週2回通所利用、不安症、ADL自立だが不穏が強い、施設入居は早かったのでは。　\n① 手すり（ベスポジＢＰＺ基本セット 丸型ベース） 300単位（150単位）×2本 ┗ TAISコード：00254-000410\n② 手すり（ウェーブ型手すりロング BPE-300-40） 106単位（53単位）×2本 ┗ TAISコード：00254-000133\n合計：812単位 （半月合計：406単位）\n",
+        "socialWorker": "",
+        "reminder": "なし",
+        "place": "住宅型有料老人ホームハイビスカス",
+        "serviceTicketStatus": "未確認",
+        "type": "担当者会議（新規）",
+        "office": "鹿児島（ACG）",
+        "attendees": "ご本人様、あおぞら黒岩CM、デイ小田様、",
+        "careManager": "黒岩CM"
       }
     ],
     "changeRecords": [
@@ -458917,19 +459129,34 @@
     "receiptCheckTarget": true,
     "attributeHistory": [
       {
-        "id": "hist-1794968237956-base-78bf8",
-        "field": "receiptCheckTarget",
+        "recordedAt": "2026-11-18T02:17:17.956Z",
         "value": "自動判定",
         "effectiveFrom": "",
+        "note": "記録開始前の値",
+        "field": "receiptCheckTarget",
+        "id": "hist-1794968237956-base-78bf8"
+      },
+      {
         "recordedAt": "2026-11-18T02:17:17.956Z",
+        "value": "対象",
+        "field": "receiptCheckTarget",
+        "effectiveFrom": "2026-11-18",
+        "id": "hist-1794968237956-asnqi"
+      },
+      {
+        "id": "hist-1796274429225-base-wam4m",
+        "field": "paymentType",
+        "value": "非生保",
+        "effectiveFrom": "",
+        "recordedAt": "2026-12-03T05:07:09.225Z",
         "note": "記録開始前の値"
       },
       {
-        "id": "hist-1794968237956-asnqi",
-        "field": "receiptCheckTarget",
-        "value": "対象",
-        "effectiveFrom": "2026-11-18",
-        "recordedAt": "2026-11-18T02:17:17.956Z"
+        "id": "hist-1796274429225-3pnz7",
+        "field": "paymentType",
+        "value": "生保",
+        "effectiveFrom": "2026-11-17",
+        "recordedAt": "2026-12-03T05:07:09.225Z"
       }
     ]
   },
@@ -459675,6 +459902,21 @@
     ],
     "changeRecords": [
       {
+        "id": "kintone-197-movein-1492",
+        "recordDate": "2026-12-02",
+        "office": "鹿児島（ACG）",
+        "infoType": "施設入居新規",
+        "recorder": "kintone自動連携",
+        "billingStartDateNew": "2026-12-02",
+        "billingStopDateCancel": "",
+        "billingStopDateHospital": "",
+        "wholesalerStopContactStatus": "未対応",
+        "billingStartDateDischarge": "",
+        "wholesalerResumeContactStatus": "未対応",
+        "usageCategory": "介護保険レンタル",
+        "note": "kintoneアプリID 197から自動連携（レコード番号: 1492）"
+      },
+      {
         "id": "1796189857681",
         "recordDate": "2026-12-02",
         "office": "福岡（Lichi）",
@@ -459691,21 +459933,6 @@
         "demoEndDate": "",
         "note": "",
         "reminder": "なし"
-      },
-      {
-        "id": "kintone-197-movein-1492",
-        "recordDate": "2026-12-02",
-        "office": "鹿児島（ACG）",
-        "infoType": "施設入居新規",
-        "recorder": "kintone自動連携",
-        "billingStartDateNew": "2026-12-02",
-        "billingStopDateCancel": "",
-        "billingStopDateHospital": "",
-        "wholesalerStopContactStatus": "未対応",
-        "billingStartDateDischarge": "",
-        "wholesalerResumeContactStatus": "未対応",
-        "usageCategory": "介護保険レンタル",
-        "note": "kintoneアプリID 197から自動連携（レコード番号: 1492）"
       }
     ],
     "plannedEquipment": [],
@@ -459767,6 +459994,21 @@
     ],
     "changeRecords": [
       {
+        "id": "kintone-197-movein-1493",
+        "recordDate": "2026-12-02",
+        "office": "鹿児島（ACG）",
+        "infoType": "施設入居新規",
+        "recorder": "kintone自動連携",
+        "billingStartDateNew": "2026-12-02",
+        "billingStopDateCancel": "",
+        "billingStopDateHospital": "",
+        "wholesalerStopContactStatus": "未対応",
+        "billingStartDateDischarge": "",
+        "wholesalerResumeContactStatus": "未対応",
+        "usageCategory": "介護保険レンタル",
+        "note": "kintoneアプリID 197から自動連携（レコード番号: 1493）"
+      },
+      {
         "id": "1796181668284",
         "recordDate": "2026-12-02",
         "office": "鹿児島（ACG）",
@@ -459783,21 +460025,6 @@
         "demoEndDate": "",
         "note": "特殊寝台",
         "reminder": "なし"
-      },
-      {
-        "id": "kintone-197-movein-1493",
-        "recordDate": "2026-12-02",
-        "office": "鹿児島（ACG）",
-        "infoType": "施設入居新規",
-        "recorder": "kintone自動連携",
-        "billingStartDateNew": "2026-12-02",
-        "billingStopDateCancel": "",
-        "billingStopDateHospital": "",
-        "wholesalerStopContactStatus": "未対応",
-        "billingStartDateDischarge": "",
-        "wholesalerResumeContactStatus": "未対応",
-        "usageCategory": "介護保険レンタル",
-        "note": "kintoneアプリID 197から自動連携（レコード番号: 1493）"
       }
     ],
     "plannedEquipment": [],
@@ -459828,8 +460055,8 @@
     "insuranceNumber": "",
     "keyPerson": {
       "name": "",
-      "relationship": "",
-      "contact": ""
+      "contact": "",
+      "relationship": ""
     },
     "careSupportOffice": "あおぞら介護ステーション福岡居宅介護支援事業所",
     "careManager": "片山CM",
@@ -459838,6 +460065,24 @@
     "isWelfareEquipmentUser": false,
     "meetings": [],
     "changeRecords": [
+      {
+        "id": "1796282026599",
+        "recordDate": "2026-12-03",
+        "office": "福岡（Lichi）",
+        "infoType": "変更あり",
+        "recorder": "",
+        "usageCategory": "自費レンタル・介護保険レンタル",
+        "billingStartDateNew": "",
+        "billingStopDateCancel": "",
+        "billingStopDateHospital": "",
+        "wholesalerStopContactStatus": "未対応",
+        "billingStartDateDischarge": "",
+        "wholesalerResumeContactStatus": "未対応",
+        "demoStartDate": "",
+        "demoEndDate": "",
+        "note": "自費中、例外給付予定であるが時期未定。\nマットレスの機種変更で明日 納品。\n12-5735-1 / 00614-000006",
+        "reminder": "なし"
+      },
       {
         "id": "1794817072481",
         "recordDate": "2026-11-16",
@@ -460169,12 +460414,12 @@
     "gender": "女性",
     "facilityName": "",
     "roomNumber": "",
-    "careLevel": "申請中",
+    "careLevel": "要介護1",
     "copayRate": "1割",
     "insuranceCardStatus": "",
     "burdenProportionCertificateStatus": "",
     "currentStatus": "在宅",
-    "paymentType": "非生保",
+    "paymentType": "生保",
     "billingCategory": "",
     "kaipokeRegistrationStatus": "未登録",
     "insuranceNumber": "",
@@ -460188,12 +460433,34 @@
     "address": "",
     "medicalHistory": "",
     "isWelfareEquipmentUser": false,
-    "meetings": [],
+    "meetings": [
+      {
+        "id": "1796277610356",
+        "date": "2026-12-03",
+        "office": "鹿児島（ACG）",
+        "type": "担当者会議（新規）",
+        "recorder": "栄",
+        "place": "",
+        "attendees": "ご本人様、あおぞら田村栗秋管理者、あおぞら訪問看護今里様",
+        "careSupportOffice": "",
+        "careManager": "",
+        "hospital": "牟田病院",
+        "socialWorker": "",
+        "usageCategory": "介護保険レンタル",
+        "carePlanStatus": "未確認",
+        "serviceTicketStatus": "未確認",
+        "content": "既往歴　：　外傷性くも膜下出血・右大腿骨遠位端骨折・胃癌手術（令和4年）・白内障手術・鼠経ヘルニア手術・虫垂炎切除・子宮全摘\n住所　：　福岡市早良区星の原団地66-207 (独居）\n\nADL\n意志疎通　：　問題なし　（　年相応の物忘れあり　）\n歩行　：　一部介助　（　独歩可能だがふらつきと転倒歴あり　車いす・歩行器が望ましい\n）\n食事　：　自立　（　セッティングあれば自己摂取可　糖尿病食　1,440cal   軟飯・一口大　）\n排泄　：　一部介助　（　誘導が必要　車いす　リハビリ時は前腕支持型歩行器　）\n入浴　：　一部介助　（　介助浴　）\n※　人と話す事好き　マージャン好き　\n※特殊寝台（自費R乗り降りどちらからでも）、車いす（自走式）、歩行器（馬蹄式）",
+        "reminder": "なし",
+        "summary": ""
+      }
+    ],
     "changeRecords": [],
     "plannedEquipment": [],
     "selectedEquipment": [],
     "startDate": "",
-    "salesRecords": []
+    "salesRecords": [],
+    "location": "",
+    "attributeHistory": []
   },
   {
     "id": "9622",
@@ -460366,12 +460633,12 @@
     "gender": "女性",
     "facilityName": "",
     "roomNumber": "",
-    "careLevel": "申請中",
+    "careLevel": "要支援1",
     "copayRate": "1割",
     "insuranceCardStatus": "",
     "burdenProportionCertificateStatus": "",
     "currentStatus": "在宅",
-    "paymentType": "非生保",
+    "paymentType": "生保",
     "billingCategory": "",
     "kaipokeRegistrationStatus": "未登録",
     "insuranceNumber": "",
@@ -460385,12 +460652,34 @@
     "address": "",
     "medicalHistory": "",
     "isWelfareEquipmentUser": false,
-    "meetings": [],
+    "meetings": [
+      {
+        "id": "1796262985857",
+        "date": "2026-12-03",
+        "office": "鹿児島（ACG）",
+        "type": "カンファレンス時",
+        "recorder": "栄",
+        "place": "",
+        "attendees": "ご本人様、息子様",
+        "careSupportOffice": "",
+        "careManager": "",
+        "hospital": "",
+        "socialWorker": "",
+        "usageCategory": "自費レンタル",
+        "carePlanStatus": "未確認",
+        "serviceTicketStatus": "未確認",
+        "content": "※自費レンタルベッド\n要支援1\n傷病名:\n左乳癌、多発転移（多発骨・肺・肝転移、ER+, PgR+, HER2-）\n転移性脳腫瘍治療後\nくも膜下出血治療後\n経過および治療状況:\n2023年1月〜2月：多発骨・肺・リンパ節転移を伴う進行乳癌と診断され、ホルモン療法およびデノスマブを開始し病状縮小。\n2025年1月：肝転移疑いによりホルモン療法を変更（AI→TAM）、腫瘍マーカーは低下傾向へ。\n2026年1月：腫瘍マーカーの上昇や肝転移のわずかな増大が認められたが、QOL維持や本人の希望を考慮しホルモン療法を継続。\n2026年7月〜8月：脳転移の診断を受け、ガンマナイフ治療を施行。治療後にふらつきや見当識障害様の症状は消失。\n2026年10月〜11月：乳癌再発に対しレジメンを変更（イブランス＋フェソロデックス開始）。CTで肺・肝転移の増悪傾向がみられるが、変更直後のため現行の治療計画を継続予定",
+        "reminder": "なし",
+        "summary": ""
+      }
+    ],
     "changeRecords": [],
     "plannedEquipment": [],
     "selectedEquipment": [],
     "startDate": "",
-    "salesRecords": []
+    "salesRecords": [],
+    "location": "",
+    "attributeHistory": []
   },
   {
     "id": "9627",
@@ -461063,12 +461352,34 @@
     "address": "",
     "medicalHistory": "",
     "isWelfareEquipmentUser": false,
-    "meetings": [],
+    "meetings": [
+      {
+        "id": "1796274156043",
+        "date": "2026-12-03",
+        "office": "鹿児島（ACG）",
+        "type": "カンファレンス時",
+        "recorder": "杉井 宣太",
+        "place": "",
+        "attendees": "施設 上國料部長、看護 今里さん、田中さん、三樹CM",
+        "careSupportOffice": "",
+        "careManager": "",
+        "hospital": "",
+        "socialWorker": "",
+        "usageCategory": "介護保険レンタル",
+        "carePlanStatus": "未確認",
+        "serviceTicketStatus": "未確認",
+        "content": "生活保護 要介護３ 外部CM かも ACG\n１２月８日に転院。し そこから入居\n車椅子 自走  ４２幅\nベッド 左から ２\nマットレス c３\nスライディングボード\n\n経緯\n透析週３回。２日に一回\n貧血で入院 透析３回 抗生剤服薬\n特に大きな変化なく過ごされている。\n\nCMYより\n食事⇒普通食 セッティングで可能。\n排泄⇒オムツ使用 車椅子は自走している\n移乗⇒スライディングボード 硬いやつで自分で移乗可能。\n風呂 週一のシャワー浴槽はない。\n医療面⇒ 処置は透析ぐらいで特にもうない。お通じの時に交換。\n本人様過ごし方 ほぼ部屋にいる、アクティブに動くことはなし。\n田中様\n透析病院 変更有り。連携中。\nシャワー浴は全介助です。\n施設\n移動面 自走可能です 移乗動作はボードを使用\nナースコール頻度は少ない。\nベッド上で座位保持⇒可能。\n寝返り 起き上がり 可能。\n更衣⇒上肢は自立、整容⇒ひげ剃りなど、 可能。\n排便⇒している。便秘気味です 本人が服薬嫌い グリセリン浣腸で排泄。本人から言う。\n食事 嚥下 問題無し。\n血糖測定 毎食前有り 数値次第で\n福祉用具\nボード 車イス 誰の？⇒病院の物。\nベッドは左。\nマットレス⇒通常。\n\n望むことはそこまで思いつかない \nたまにそとでて ラーメン食べたい",
+        "reminder": "なし",
+        "summary": ""
+      }
+    ],
     "changeRecords": [],
     "plannedEquipment": [],
     "selectedEquipment": [],
     "startDate": "",
-    "salesRecords": []
+    "salesRecords": [],
+    "location": "",
+    "attributeHistory": []
   },
   {
     "id": "9642",
@@ -461579,6 +461890,21 @@
     ],
     "changeRecords": [
       {
+        "id": "kintone-197-movein-1491",
+        "recordDate": "2026-12-02",
+        "office": "鹿児島（ACG）",
+        "infoType": "施設入居新規",
+        "recorder": "kintone自動連携",
+        "billingStartDateNew": "2026-12-02",
+        "billingStopDateCancel": "",
+        "billingStopDateHospital": "",
+        "wholesalerStopContactStatus": "未対応",
+        "billingStartDateDischarge": "",
+        "wholesalerResumeContactStatus": "未対応",
+        "usageCategory": "介護保険レンタル",
+        "note": "kintoneアプリID 197から自動連携（レコード番号: 1491）"
+      },
+      {
         "wholesalerResumeContactStatus": "未対応",
         "recorder": "栄",
         "reminder": "なし",
@@ -461595,21 +461921,6 @@
         "billingStopDateCancel": "",
         "id": "1796039422703",
         "wholesalerStopContactStatus": "未対応"
-      },
-      {
-        "id": "kintone-197-movein-1491",
-        "recordDate": "2026-12-02",
-        "office": "鹿児島（ACG）",
-        "infoType": "施設入居新規",
-        "recorder": "kintone自動連携",
-        "billingStartDateNew": "2026-12-02",
-        "billingStopDateCancel": "",
-        "billingStopDateHospital": "",
-        "wholesalerStopContactStatus": "未対応",
-        "billingStartDateDischarge": "",
-        "wholesalerResumeContactStatus": "未対応",
-        "usageCategory": "介護保険レンタル",
-        "note": "kintoneアプリID 197から自動連携（レコード番号: 1491）"
       }
     ],
     "plannedEquipment": [],
@@ -462059,6 +462370,114 @@
     "nameKana": "トクベツヨウゴロウジンホームムツミエン",
     "birthDate": "",
     "gender": "男性",
+    "facilityName": "",
+    "roomNumber": "",
+    "careLevel": "申請中",
+    "copayRate": "1割",
+    "insuranceCardStatus": "",
+    "burdenProportionCertificateStatus": "",
+    "currentStatus": "在宅",
+    "paymentType": "非生保",
+    "billingCategory": "",
+    "kaipokeRegistrationStatus": "未登録",
+    "insuranceNumber": "",
+    "keyPerson": {
+      "name": "",
+      "relationship": "",
+      "contact": ""
+    },
+    "careSupportOffice": "",
+    "careManager": "",
+    "address": "",
+    "medicalHistory": "",
+    "isWelfareEquipmentUser": false,
+    "meetings": [],
+    "changeRecords": [],
+    "plannedEquipment": [],
+    "selectedEquipment": [],
+    "startDate": "",
+    "salesRecords": []
+  },
+  {
+    "id": "9666",
+    "aozoraId": "9666",
+    "office": "鹿児島（ACG）",
+    "name": "梶原 順子",
+    "nameKana": "カジハラ ヨリコ",
+    "birthDate": "1933-03-10",
+    "gender": "女性",
+    "facilityName": "",
+    "roomNumber": "",
+    "careLevel": "申請中",
+    "copayRate": "1割",
+    "insuranceCardStatus": "",
+    "burdenProportionCertificateStatus": "",
+    "currentStatus": "在宅",
+    "paymentType": "非生保",
+    "billingCategory": "",
+    "kaipokeRegistrationStatus": "未登録",
+    "insuranceNumber": "",
+    "keyPerson": {
+      "name": "",
+      "relationship": "",
+      "contact": ""
+    },
+    "careSupportOffice": "",
+    "careManager": "",
+    "address": "",
+    "medicalHistory": "",
+    "isWelfareEquipmentUser": false,
+    "meetings": [],
+    "changeRecords": [],
+    "plannedEquipment": [],
+    "selectedEquipment": [],
+    "startDate": "",
+    "salesRecords": []
+  },
+  {
+    "id": "9667",
+    "aozoraId": "9667",
+    "office": "鹿児島（ACG）",
+    "name": "置鮎 忠",
+    "nameKana": "オキアユ タダシ",
+    "birthDate": "1931-06-05",
+    "gender": "男性",
+    "facilityName": "",
+    "roomNumber": "",
+    "careLevel": "申請中",
+    "copayRate": "1割",
+    "insuranceCardStatus": "",
+    "burdenProportionCertificateStatus": "",
+    "currentStatus": "在宅",
+    "paymentType": "非生保",
+    "billingCategory": "",
+    "kaipokeRegistrationStatus": "未登録",
+    "insuranceNumber": "",
+    "keyPerson": {
+      "name": "",
+      "relationship": "",
+      "contact": ""
+    },
+    "careSupportOffice": "",
+    "careManager": "",
+    "address": "",
+    "medicalHistory": "",
+    "isWelfareEquipmentUser": false,
+    "meetings": [],
+    "changeRecords": [],
+    "plannedEquipment": [],
+    "selectedEquipment": [],
+    "startDate": "",
+    "salesRecords": []
+  },
+  {
+    "id": "9668",
+    "aozoraId": "9668",
+    "office": "鹿児島（ACG）",
+    "name": "原口 亜紀",
+    "nameKana": "ハラグチ アキ",
+    "birthDate": "1965-11-05",
+    "gender": "女性",
     "facilityName": "",
     "roomNumber": "",
     "careLevel": "申請中",
