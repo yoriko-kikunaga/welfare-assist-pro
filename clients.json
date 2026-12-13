@@ -303999,8 +303999,8 @@
     "kaipokeRegistrationStatus": "登録済",
     "insuranceNumber": "",
     "keyPerson": {
-      "relationship": "",
       "name": "",
+      "relationship": "",
       "contact": ""
     },
     "careSupportOffice": "ケアステーションつばさ",
@@ -304010,26 +304010,44 @@
     "isWelfareEquipmentUser": true,
     "meetings": [
       {
-        "serviceTicketStatus": "未確認",
-        "careManager": "渡邉 加奈恵",
-        "date": "2026-09-28",
-        "socialWorker": "",
         "summary": "",
+        "type": "担当者会議（更新）",
+        "carePlanStatus": "未確認",
+        "hospital": "",
+        "serviceTicketStatus": "未確認",
+        "date": "2026-09-28",
+        "office": "鹿児島（ACG）",
         "id": "1790577040415",
-        "attendees": "",
         "content": "デイ中止 ヘルパー手厚くするための追加。\nCM\n病院受診などで様子見た時\n歩行器のしようかどうかと思った。\n\nリトルターンとかの 歩行器検討\n\nベッド上での排泄おおいいい\nトイレ誘導\n歩行器追加。",
         "place": "",
-        "reminder": "なし",
+        "careManager": "渡邉 加奈恵",
         "usageCategory": "介護保険レンタル",
-        "hospital": "",
-        "carePlanStatus": "未確認",
-        "careSupportOffice": "ケアステーションつばさ",
-        "type": "担当者会議（更新）",
+        "attendees": "",
+        "socialWorker": "",
         "recorder": "",
-        "office": "鹿児島（ACG）"
+        "careSupportOffice": "ケアステーションつばさ",
+        "reminder": "なし"
       }
     ],
     "changeRecords": [
+      {
+        "id": "1797067725650",
+        "recordDate": "2026-12-12",
+        "office": "鹿児島（ACG）",
+        "infoType": "デモ",
+        "recorder": "杉井 宣太",
+        "usageCategory": "介護保険レンタル",
+        "billingStartDateNew": "",
+        "billingStopDateCancel": "",
+        "billingStopDateHospital": "",
+        "wholesalerStopContactStatus": "未対応",
+        "billingStartDateDischarge": "",
+        "wholesalerResumeContactStatus": "未対応",
+        "demoStartDate": "",
+        "demoEndDate": "",
+        "note": "CMより \n杖のお試しの希望有り\n日建",
+        "reminder": "なし"
+      },
       {
         "id": "kintone-197-movein-586",
         "recordDate": "2024-11-12",
@@ -374887,24 +374905,6 @@
         "note": "kintoneアプリID 184から自動連携（レコード番号: 928）"
       },
       {
-        "wholesalerStopContactStatus": "未対応",
-        "billingStartDateNew": "",
-        "demoEndDate": "",
-        "reminder": "なし",
-        "billingStartDateDischarge": "",
-        "usageCategory": "",
-        "demoStartDate": "",
-        "recordDate": "2026-09-18",
-        "id": "1789701847134",
-        "wholesalerResumeContactStatus": "未対応",
-        "billingStopDateHospital": "",
-        "infoType": "変更あり",
-        "office": "鹿児島（ACG）",
-        "billingStopDateCancel": "",
-        "recorder": "杉井 宣太",
-        "note": "区分変更 要介護５に\n担当者会議28日すると。"
-      },
-      {
         "id": "kintone-184-hospitalization-1048",
         "recordDate": "2026-12-12",
         "office": "鹿児島（ACG）",
@@ -374933,6 +374933,24 @@
         "wholesalerResumeContactStatus": "未対応",
         "usageCategory": "介護保険レンタル",
         "note": "kintoneアプリID 184から自動連携（レコード番号: 1048）"
+      },
+      {
+        "wholesalerStopContactStatus": "未対応",
+        "billingStartDateNew": "",
+        "demoEndDate": "",
+        "reminder": "なし",
+        "billingStartDateDischarge": "",
+        "usageCategory": "",
+        "demoStartDate": "",
+        "recordDate": "2026-09-18",
+        "id": "1789701847134",
+        "wholesalerResumeContactStatus": "未対応",
+        "billingStopDateHospital": "",
+        "infoType": "変更あり",
+        "office": "鹿児島（ACG）",
+        "billingStopDateCancel": "",
+        "recorder": "杉井 宣太",
+        "note": "区分変更 要介護５に\n担当者会議28日すると。"
       }
     ],
     "plannedEquipment": [],
@@ -464363,6 +464381,21 @@
     ],
     "changeRecords": [
       {
+        "id": "kintone-197-movein-1500",
+        "recordDate": "2026-12-11",
+        "office": "鹿児島（ACG）",
+        "infoType": "施設入居新規",
+        "recorder": "kintone自動連携",
+        "billingStartDateNew": "2026-12-11",
+        "billingStopDateCancel": "",
+        "billingStopDateHospital": "",
+        "wholesalerStopContactStatus": "未対応",
+        "billingStartDateDischarge": "",
+        "wholesalerResumeContactStatus": "未対応",
+        "usageCategory": "介護保険レンタル",
+        "note": "kintoneアプリID 197から自動連携（レコード番号: 1500）"
+      },
+      {
         "id": "1797040194479",
         "recordDate": "2026-12-12",
         "office": "鹿児島（ACG）",
@@ -464379,21 +464412,6 @@
         "demoEndDate": "",
         "note": "手すり検討 本人様より\n\n販売品の靴 購入\n２５の３L 茶色 油山へ配達",
         "reminder": "なし"
-      },
-      {
-        "id": "kintone-197-movein-1500",
-        "recordDate": "2026-12-11",
-        "office": "鹿児島（ACG）",
-        "infoType": "施設入居新規",
-        "recorder": "kintone自動連携",
-        "billingStartDateNew": "2026-12-11",
-        "billingStopDateCancel": "",
-        "billingStopDateHospital": "",
-        "wholesalerStopContactStatus": "未対応",
-        "billingStartDateDischarge": "",
-        "wholesalerResumeContactStatus": "未対応",
-        "usageCategory": "介護保険レンタル",
-        "note": "kintoneアプリID 197から自動連携（レコード番号: 1500）"
       }
     ],
     "plannedEquipment": [],
