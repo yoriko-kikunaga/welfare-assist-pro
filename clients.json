@@ -58255,7 +58255,7 @@
     "gender": "男性",
     "facilityName": "永吉",
     "roomNumber": "323",
-    "careLevel": "要介護1",
+    "careLevel": "要介護3",
     "copayRate": "1割",
     "insuranceCardStatus": "",
     "burdenProportionCertificateStatus": "",
@@ -58274,7 +58274,27 @@
     "address": "",
     "medicalHistory": "",
     "isWelfareEquipmentUser": true,
-    "meetings": [],
+    "meetings": [
+      {
+        "id": "1798183644932",
+        "date": "2026-12-25",
+        "office": "鹿児島（ACG）",
+        "type": "その他",
+        "recorder": "栄",
+        "place": "あおぞら永吉",
+        "attendees": "ご本人様、保佐人、赤司CM、坂元施設長、木原薬剤師、畠中看護師",
+        "careSupportOffice": "あおぞら介護ステーション居宅介護支援事業所",
+        "careManager": "赤司 幸枝",
+        "hospital": "",
+        "socialWorker": "",
+        "usageCategory": "介護保険レンタル",
+        "carePlanStatus": "未確認",
+        "serviceTicketStatus": "未確認",
+        "content": "要介護度3へ\n特殊寝台は自費から介護保険レンタルへ移行\n介助バー166単位に変更するか？車いす付属品（クッション）、介助バーデモ依頼あり",
+        "reminder": "なし",
+        "summary": ""
+      }
+    ],
     "changeRecords": [
       {
         "id": "kintone-197-movein-273",
@@ -58358,7 +58378,8 @@
     "startDate": "",
     "salesRecords": [],
     "location": "永吉",
-    "insuranceRentalBillingTotal": 7860
+    "insuranceRentalBillingTotal": 7860,
+    "attributeHistory": []
   },
   {
     "id": "1484",
@@ -64088,6 +64109,21 @@
     "meetings": [],
     "changeRecords": [
       {
+        "id": "kintone-197-movein-222",
+        "recordDate": "2022-08-08",
+        "office": "鹿児島（ACG）",
+        "infoType": "施設入居新規",
+        "recorder": "kintone自動連携",
+        "billingStartDateNew": "2022-08-08",
+        "billingStopDateCancel": "",
+        "billingStopDateHospital": "",
+        "wholesalerStopContactStatus": "未対応",
+        "billingStartDateDischarge": "",
+        "wholesalerResumeContactStatus": "未対応",
+        "usageCategory": "介護保険レンタル",
+        "note": "kintoneアプリID 197から自動連携（レコード番号: 222）"
+      },
+      {
         "id": "1798094517565",
         "recordDate": "2026-12-24",
         "office": "鹿児島（ACG）",
@@ -64104,21 +64140,6 @@
         "demoEndDate": "",
         "note": "車いす用クッションデモ",
         "reminder": "なし"
-      },
-      {
-        "id": "kintone-197-movein-222",
-        "recordDate": "2022-08-08",
-        "office": "鹿児島（ACG）",
-        "infoType": "施設入居新規",
-        "recorder": "kintone自動連携",
-        "billingStartDateNew": "2022-08-08",
-        "billingStopDateCancel": "",
-        "billingStopDateHospital": "",
-        "wholesalerStopContactStatus": "未対応",
-        "billingStartDateDischarge": "",
-        "wholesalerResumeContactStatus": "未対応",
-        "usageCategory": "介護保険レンタル",
-        "note": "kintoneアプリID 197から自動連携（レコード番号: 222）"
       }
     ],
     "plannedEquipment": [],
@@ -120182,7 +120203,7 @@
     "gender": "男性",
     "facilityName": "在宅",
     "roomNumber": "",
-    "careLevel": "要介護2",
+    "careLevel": "要介護1",
     "copayRate": "1割",
     "insuranceCardStatus": "",
     "burdenProportionCertificateStatus": "",
@@ -120192,9 +120213,9 @@
     "kaipokeRegistrationStatus": "登録済",
     "insuranceNumber": "",
     "keyPerson": {
+      "relationship": "",
       "name": "",
-      "contact": "",
-      "relationship": ""
+      "contact": ""
     },
     "careSupportOffice": "あおぞら介護ステーション居宅介護支援事業所",
     "careManager": "黒田 宏",
@@ -120203,23 +120224,23 @@
     "isWelfareEquipmentUser": true,
     "meetings": [
       {
-        "attendees": "本人様、エンジェルホワイト 本村様、黒田CM、福祉用具杉井、 訪問看護重富さん",
-        "id": "1792397398070",
-        "careManager": "黒田 宏",
-        "serviceTicketStatus": "未確認",
-        "careSupportOffice": "あおぞら介護ステーション居宅介護支援事業所",
-        "recorder": "杉井 宣太",
-        "type": "担当者会議（新規）",
-        "socialWorker": "",
         "office": "鹿児島（ACG）",
         "hospital": "",
-        "usageCategory": "自費レンタル",
-        "reminder": "なし",
-        "summary": "",
+        "careManager": "黒田 宏",
+        "careSupportOffice": "あおぞら介護ステーション居宅介護支援事業所",
+        "type": "担当者会議（新規）",
+        "carePlanStatus": "未確認",
+        "socialWorker": "",
+        "recorder": "杉井 宣太",
+        "id": "1792397398070",
         "date": "2026-10-19",
-        "content": "2026年10月19日 退院。\n要介護2から要介護1に変更。\n\n自費ベッド：2200円\n今後：区分変更予定\n\n既往歴：精神疾患、脳梗塞、気管支喘息。\n今年、結核で入院。リハビリも実施し、入院前のレベルまで回復。\n9月に退院予定だったが、薬の副反応（痒み）が出たため延期。\n入院前に認定調査を実施し、認定更新で要介護1となった。\n\n薬局が訪問して薬を届けており、訪問看護と連携している。\n朝と昼は就労しており、昼の服薬と夕方の服薬の促しは「エンジェル」が対応。\n\n医師より：\n結核は落ち着いたが、耐性菌の心配があるため服薬管理は必須。\n肝機能への影響があるため、飲酒は禁忌。栄養状態にも留意すること。\n6月までは服薬を確実に継続する。\n\n精神訪問看護：心身の確認を行う。\n福祉用具：手すりは継続。歩行状態は以前より良くなった（入院時にリハビリ実施済み）。\n\nリハビリの検討：\n引き続き週6日の就労を無理のない範囲で行う。\n訪問看護にてリハビリ追加の検討・確認を行う。\nピルケースへの収納は、就労先に持参するため問題なし。\n\n福祉用具：\n立ち上がりに手すりを使用しているため継続。\nベッドは新しいものを購入するか検討中。その際は現在のものを引き上げる。要介護1のため自費へ移行となる。\n\nエンジェル：\n特に報告事項なし。\n就労中に体調変化があれば訪問看護に相談し、そこから医師へ繋いでもらうこととする。",
+        "summary": "",
+        "attendees": "本人様、エンジェルホワイト 本村様、黒田CM、福祉用具杉井、 訪問看護重富さん",
+        "reminder": "なし",
         "place": "",
-        "carePlanStatus": "未確認"
+        "usageCategory": "自費レンタル",
+        "content": "2026年10月19日 退院。\n要介護2から要介護1に変更。\n\n自費ベッド：2200円\n今後：区分変更予定\n\n既往歴：精神疾患、脳梗塞、気管支喘息。\n今年、結核で入院。リハビリも実施し、入院前のレベルまで回復。\n9月に退院予定だったが、薬の副反応（痒み）が出たため延期。\n入院前に認定調査を実施し、認定更新で要介護1となった。\n\n薬局が訪問して薬を届けており、訪問看護と連携している。\n朝と昼は就労しており、昼の服薬と夕方の服薬の促しは「エンジェル」が対応。\n\n医師より：\n結核は落ち着いたが、耐性菌の心配があるため服薬管理は必須。\n肝機能への影響があるため、飲酒は禁忌。栄養状態にも留意すること。\n6月までは服薬を確実に継続する。\n\n精神訪問看護：心身の確認を行う。\n福祉用具：手すりは継続。歩行状態は以前より良くなった（入院時にリハビリ実施済み）。\n\nリハビリの検討：\n引き続き週6日の就労を無理のない範囲で行う。\n訪問看護にてリハビリ追加の検討・確認を行う。\nピルケースへの収納は、就労先に持参するため問題なし。\n\n福祉用具：\n立ち上がりに手すりを使用しているため継続。\nベッドは新しいものを購入するか検討中。その際は現在のものを引き上げる。要介護1のため自費へ移行となる。\n\nエンジェル：\n特に報告事項なし。\n就労中に体調変化があれば訪問看護に相談し、そこから医師へ繋いでもらうこととする。",
+        "serviceTicketStatus": "未確認"
       }
     ],
     "changeRecords": [
@@ -276465,13 +276486,13 @@
     "nameKana": "タケダ ヒサミ",
     "birthDate": "1948-06-29",
     "gender": "女性",
-    "facilityName": "四元",
-    "roomNumber": "D206",
+    "facilityName": "",
+    "roomNumber": "",
     "careLevel": "申請中",
     "copayRate": "1割",
     "insuranceCardStatus": "",
     "burdenProportionCertificateStatus": "",
-    "currentStatus": "施設入居中",
+    "currentStatus": "在宅",
     "paymentType": "非生保",
     "billingCategory": "",
     "kaipokeRegistrationStatus": "未登録",
@@ -276520,7 +276541,7 @@
       },
       {
         "id": "kintone-184-discharge-951",
-        "recordDate": "9999-12-31",
+        "recordDate": "2026-12-24",
         "office": "鹿児島（ACG）",
         "infoType": "退院（サービス開始）",
         "recorder": "kintone自動連携",
@@ -276528,7 +276549,7 @@
         "billingStopDateCancel": "",
         "billingStopDateHospital": "",
         "wholesalerStopContactStatus": "未対応",
-        "billingStartDateDischarge": "9999-12-31",
+        "billingStartDateDischarge": "2026-12-24",
         "wholesalerResumeContactStatus": "未対応",
         "usageCategory": "介護保険レンタル",
         "note": "kintoneアプリID 184から自動連携（レコード番号: 951）"
@@ -305706,9 +305727,9 @@
     "kaipokeRegistrationStatus": "登録済",
     "insuranceNumber": "",
     "keyPerson": {
-      "relationship": "",
       "contact": "",
-      "name": ""
+      "name": "",
+      "relationship": ""
     },
     "careSupportOffice": "居宅介護支援事業所おじゃったもんせ",
     "careManager": "久木田 聡美",
@@ -305794,6 +305815,32 @@
         "office": "鹿児島（ACG）",
         "ownProductId": "",
         "orderPlacedDate": ""
+      },
+      {
+        "id": "1798200840395",
+        "name": "福祉用具　特殊寝台（介護用ベッド）",
+        "category": "",
+        "office": "鹿児島（ACG）",
+        "recorder": "",
+        "propertyAttribute": "自社物件",
+        "ownProductCategory": "",
+        "ownProductId": "",
+        "taisCode": "",
+        "manufacturer": "",
+        "wholesaler": "",
+        "units": "",
+        "kaipokeStatus": "未登録",
+        "status": "自費レンタル",
+        "orderReceivedDate": "",
+        "orderPlacedDate": "",
+        "purchaseDate": "",
+        "deliveryDate": "",
+        "startDate": "2026-12-01",
+        "endDate": "",
+        "selfPayProductName": "福祉用具　特殊寝台（介護用ベッド）",
+        "quantity": 1,
+        "unitPrice": 2000,
+        "taxType": "10％"
       }
     ],
     "startDate": "",
@@ -310983,16 +311030,36 @@
     "kaipokeRegistrationStatus": "未登録",
     "insuranceNumber": "",
     "keyPerson": {
-      "contact": "",
+      "relationship": "",
       "name": "",
-      "relationship": ""
+      "contact": ""
     },
     "careSupportOffice": "ケアプランセンターen",
     "careManager": "土井久美子",
     "address": "",
     "medicalHistory": "",
     "isWelfareEquipmentUser": true,
-    "meetings": [],
+    "meetings": [
+      {
+        "id": "1798174854618",
+        "date": "2026-12-25",
+        "office": "鹿児島（ACG）",
+        "type": "その他",
+        "recorder": "栄",
+        "place": "あおぞら野芥",
+        "attendees": "土井CM、野芥花岡施設長、デイ上田様、訪問介護重管理者",
+        "careSupportOffice": "ケアプランセンターen",
+        "careManager": "土井久美子",
+        "hospital": "",
+        "socialWorker": "",
+        "usageCategory": "介護保険レンタル",
+        "carePlanStatus": "未確認",
+        "serviceTicketStatus": "未確認",
+        "content": "プラン変更前担会\nヘルパー買物支援追加\n血液検査を拒否されている\n体重増加の後、リハビリ拒否がある\n買物支援の際のお金管理は要確認\n福祉用具の注意事項ご説明\n",
+        "reminder": "なし",
+        "summary": ""
+      }
+    ],
     "changeRecords": [
       {
         "id": "kintone-184-hospitalization-549",
@@ -311170,12 +311237,12 @@
     "receiptCheckTarget": true,
     "attributeHistory": [
       {
-        "effectiveFrom": "",
         "id": "hist-1783047011603-base-17a8f",
-        "value": "自動判定",
-        "field": "receiptCheckTarget",
+        "note": "記録開始前の値",
         "recordedAt": "2026-07-03T02:50:11.603Z",
-        "note": "記録開始前の値"
+        "value": "自動判定",
+        "effectiveFrom": "",
+        "field": "receiptCheckTarget"
       },
       {
         "recordedAt": "2026-07-03T02:50:11.603Z",
@@ -311185,34 +311252,34 @@
         "effectiveFrom": "2026-06-01"
       },
       {
-        "note": "記録開始前の値",
-        "recordedAt": "2026-07-03T02:50:50.299Z",
-        "effectiveFrom": "",
-        "value": "あおぞら介護ステーション居宅介護支援事業所",
         "id": "hist-1783047050299-base-orssl",
-        "field": "careSupportOffice"
-      },
-      {
-        "recordedAt": "2026-07-03T02:50:50.299Z",
-        "id": "hist-1783047050299-ouer9",
-        "effectiveFrom": "2026-06-01",
-        "value": "ケアプランセンターen",
-        "field": "careSupportOffice"
-      },
-      {
         "effectiveFrom": "",
         "note": "記録開始前の値",
-        "recordedAt": "2026-07-03T02:51:16.570Z",
-        "id": "hist-1783047076570-base-g2w2j",
-        "value": "田中 真里",
-        "field": "careManager"
+        "recordedAt": "2026-07-03T02:50:50.299Z",
+        "field": "careSupportOffice",
+        "value": "あおぞら介護ステーション居宅介護支援事業所"
       },
       {
-        "id": "hist-1783047076570-d5d9l",
+        "value": "ケアプランセンターen",
+        "field": "careSupportOffice",
+        "recordedAt": "2026-07-03T02:50:50.299Z",
         "effectiveFrom": "2026-06-01",
-        "recordedAt": "2026-07-03T02:51:16.570Z",
+        "id": "hist-1783047050299-ouer9"
+      },
+      {
+        "field": "careManager",
+        "value": "田中 真里",
+        "note": "記録開始前の値",
+        "effectiveFrom": "",
+        "id": "hist-1783047076570-base-g2w2j",
+        "recordedAt": "2026-07-03T02:51:16.570Z"
+      },
+      {
+        "field": "careManager",
         "value": "土井久美子",
-        "field": "careManager"
+        "id": "hist-1783047076570-d5d9l",
+        "recordedAt": "2026-07-03T02:51:16.570Z",
+        "effectiveFrom": "2026-06-01"
       }
     ]
   },
@@ -313388,6 +313455,21 @@
     ],
     "changeRecords": [
       {
+        "id": "kintone-197-movein-615",
+        "recordDate": "2024-12-23",
+        "office": "鹿児島（ACG）",
+        "infoType": "施設入居新規",
+        "recorder": "kintone自動連携",
+        "billingStartDateNew": "2024-12-23",
+        "billingStopDateCancel": "",
+        "billingStopDateHospital": "",
+        "wholesalerStopContactStatus": "未対応",
+        "billingStartDateDischarge": "",
+        "wholesalerResumeContactStatus": "未対応",
+        "usageCategory": "介護保険レンタル",
+        "note": "kintoneアプリID 197から自動連携（レコード番号: 615）"
+      },
+      {
         "id": "1798077139423",
         "recordDate": "2026-12-24",
         "office": "鹿児島（ACG）",
@@ -313404,21 +313486,6 @@
         "demoEndDate": "",
         "note": "歩行器 追加",
         "reminder": "なし"
-      },
-      {
-        "id": "kintone-197-movein-615",
-        "recordDate": "2024-12-23",
-        "office": "鹿児島（ACG）",
-        "infoType": "施設入居新規",
-        "recorder": "kintone自動連携",
-        "billingStartDateNew": "2024-12-23",
-        "billingStopDateCancel": "",
-        "billingStopDateHospital": "",
-        "wholesalerStopContactStatus": "未対応",
-        "billingStartDateDischarge": "",
-        "wholesalerResumeContactStatus": "未対応",
-        "usageCategory": "介護保険レンタル",
-        "note": "kintoneアプリID 197から自動連携（レコード番号: 615）"
       }
     ],
     "plannedEquipment": [],
@@ -321456,8 +321523,8 @@
     "insuranceNumber": "",
     "keyPerson": {
       "name": "",
-      "relationship": "",
-      "contact": ""
+      "contact": "",
+      "relationship": ""
     },
     "careSupportOffice": "",
     "careManager": "",
@@ -321466,6 +321533,24 @@
     "isWelfareEquipmentUser": false,
     "meetings": [],
     "changeRecords": [
+      {
+        "id": "1798197281980",
+        "recordDate": "2026-12-25",
+        "office": "鹿児島（ACG）",
+        "infoType": "新規",
+        "recorder": "栄",
+        "usageCategory": "介護保険レンタル",
+        "billingStartDateNew": "2026-12-22",
+        "billingStopDateCancel": "",
+        "billingStopDateHospital": "",
+        "wholesalerStopContactStatus": "未対応",
+        "billingStartDateDischarge": "",
+        "wholesalerResumeContactStatus": "未対応",
+        "demoStartDate": "",
+        "demoEndDate": "",
+        "note": "特殊寝台、車いす",
+        "reminder": "なし"
+      },
       {
         "id": "kintone-197-movein-349",
         "recordDate": "2026-02-26",
@@ -326146,6 +326231,21 @@
         "note": "kintoneアプリID 197から自動連携（レコード番号: 724）"
       },
       {
+        "id": "kintone-197-movein-1514",
+        "recordDate": "2026-12-24",
+        "office": "鹿児島（ACG）",
+        "infoType": "施設入居新規",
+        "recorder": "kintone自動連携",
+        "billingStartDateNew": "2026-12-24",
+        "billingStopDateCancel": "",
+        "billingStopDateHospital": "",
+        "wholesalerStopContactStatus": "未対応",
+        "billingStartDateDischarge": "",
+        "wholesalerResumeContactStatus": "未対応",
+        "usageCategory": "介護保険レンタル",
+        "note": "kintoneアプリID 197から自動連携（レコード番号: 1514）"
+      },
+      {
         "billingStartDateDischarge": "",
         "id": "1786515094212",
         "demoStartDate": "",
@@ -326161,21 +326261,6 @@
         "office": "鹿児島（ACG）",
         "note": "介助バー7月30日終了カイポケ済",
         "billingStopDateCancel": ""
-      },
-      {
-        "id": "kintone-197-movein-1514",
-        "recordDate": "2026-12-24",
-        "office": "鹿児島（ACG）",
-        "infoType": "施設入居新規",
-        "recorder": "kintone自動連携",
-        "billingStartDateNew": "2026-12-24",
-        "billingStopDateCancel": "",
-        "billingStopDateHospital": "",
-        "wholesalerStopContactStatus": "未対応",
-        "billingStartDateDischarge": "",
-        "wholesalerResumeContactStatus": "未対応",
-        "usageCategory": "介護保険レンタル",
-        "note": "kintoneアプリID 197から自動連携（レコード番号: 1514）"
       }
     ],
     "plannedEquipment": [],
@@ -329885,7 +329970,7 @@
       },
       {
         "id": "kintone-184-discharge-1052",
-        "recordDate": "9999-12-31",
+        "recordDate": "2026-12-25",
         "office": "鹿児島（ACG）",
         "infoType": "退院（サービス開始）",
         "recorder": "kintone自動連携",
@@ -329893,7 +329978,7 @@
         "billingStopDateCancel": "",
         "billingStopDateHospital": "",
         "wholesalerStopContactStatus": "未対応",
-        "billingStartDateDischarge": "9999-12-31",
+        "billingStartDateDischarge": "2026-12-25",
         "wholesalerResumeContactStatus": "未対応",
         "usageCategory": "介護保険レンタル",
         "note": "kintoneアプリID 184から自動連携（レコード番号: 1052）"
@@ -351689,23 +351774,6 @@
         "note": "kintoneアプリID 184から自動連携（レコード番号: 661）"
       },
       {
-        "office": "鹿児島（ACG）",
-        "billingStopDateCancel": "",
-        "wholesalerStopContactStatus": "未対応",
-        "infoType": "デモ",
-        "wholesalerResumeContactStatus": "未対応",
-        "demoEndDate": "",
-        "recorder": "栄",
-        "billingStopDateHospital": "",
-        "note": "車いすデモ、レンタル開始は9月1日から",
-        "id": "1786515163165",
-        "billingStartDateNew": "",
-        "recordDate": "2026-08-12",
-        "demoStartDate": "2026-08-19",
-        "usageCategory": "介護保険レンタル",
-        "billingStartDateDischarge": ""
-      },
-      {
         "id": "kintone-184-hospitalization-1064",
         "recordDate": "2026-12-24",
         "office": "鹿児島（ACG）",
@@ -351734,6 +351802,23 @@
         "wholesalerResumeContactStatus": "未対応",
         "usageCategory": "介護保険レンタル",
         "note": "kintoneアプリID 184から自動連携（レコード番号: 1064）"
+      },
+      {
+        "office": "鹿児島（ACG）",
+        "billingStopDateCancel": "",
+        "wholesalerStopContactStatus": "未対応",
+        "infoType": "デモ",
+        "wholesalerResumeContactStatus": "未対応",
+        "demoEndDate": "",
+        "recorder": "栄",
+        "billingStopDateHospital": "",
+        "note": "車いすデモ、レンタル開始は9月1日から",
+        "id": "1786515163165",
+        "billingStartDateNew": "",
+        "recordDate": "2026-08-12",
+        "demoStartDate": "2026-08-19",
+        "usageCategory": "介護保険レンタル",
+        "billingStartDateDischarge": ""
       }
     ],
     "plannedEquipment": [],
@@ -378393,7 +378478,7 @@
       },
       {
         "id": "kintone-184-discharge-1049",
-        "recordDate": "9999-12-31",
+        "recordDate": "2026-12-25",
         "office": "鹿児島（ACG）",
         "infoType": "退院（サービス開始）",
         "recorder": "kintone自動連携",
@@ -378401,7 +378486,7 @@
         "billingStopDateCancel": "",
         "billingStopDateHospital": "",
         "wholesalerStopContactStatus": "未対応",
-        "billingStartDateDischarge": "9999-12-31",
+        "billingStartDateDischarge": "2026-12-25",
         "wholesalerResumeContactStatus": "未対応",
         "usageCategory": "介護保険レンタル",
         "note": "kintoneアプリID 184から自動連携（レコード番号: 1049）"
@@ -433070,8 +433155,8 @@
     "kaipokeRegistrationStatus": "登録済",
     "insuranceNumber": "",
     "keyPerson": {
-      "relationship": "",
       "name": "",
+      "relationship": "",
       "contact": ""
     },
     "careSupportOffice": "あおぞら介護ステーション福岡居宅介護支援事業所",
@@ -433081,26 +433166,44 @@
     "isWelfareEquipmentUser": true,
     "meetings": [
       {
-        "usageCategory": "介護保険レンタル",
-        "type": "担当者会議（新規）",
-        "socialWorker": "",
-        "carePlanStatus": "未確認",
-        "reminder": "なし",
-        "summary": "",
-        "careSupportOffice": "",
-        "office": "鹿児島（ACG）",
-        "content": "現在 福祉用具の介入なし\n手すりの検討し\n\n障害のケアプラン\n要介護４\n家事援助のプラン組んでいる。入れるだけ \n排泄介助 入浴支援 家事援助 身体介助 \n障害福祉のサービスと介護保険のサービス 分けて提供。\n移動支援使用可能。\n\nヘルパー \n施設と連携しながら対応。\n移動支援 希望確認しながら対応。スーパーなど行きましょう。\nーーーーーーー\n介護保険のプラン\n主訴としてリハビリしていきたい。\nヘルニア 脊柱菅狭窄症。\n歩行器自分の物がある。生活動作の訓練 乗り移り気をつけて行きましょう\nベッド 車椅子 歩行器 自分の物。\n\n手すりについては比較的どこでも設置できるような ポール型の手すりです。\n生活動線やトイレの中に設置可能です\n一旦おためしで納品しお使い頂いて確定させる。",
-        "attendees": "三樹CM 本人様 障害担当 谷浦様、あおぞら看護師 永島さん、管理者花岡さん 薬局さん  司法書士さん木下様、ヘルパー 重さん",
-        "recorder": "杉井 宣太",
-        "careManager": "",
-        "id": "1787796916575",
         "place": "野芥",
+        "socialWorker": "",
+        "attendees": "三樹CM 本人様 障害担当 谷浦様、あおぞら看護師 永島さん、管理者花岡さん 薬局さん  司法書士さん木下様、ヘルパー 重さん",
+        "careManager": "",
+        "reminder": "なし",
         "hospital": "",
+        "recorder": "杉井 宣太",
+        "office": "鹿児島（ACG）",
+        "summary": "",
         "date": "2026-08-27",
-        "serviceTicketStatus": "未確認"
+        "serviceTicketStatus": "未確認",
+        "careSupportOffice": "",
+        "type": "担当者会議（新規）",
+        "carePlanStatus": "未確認",
+        "id": "1787796916575",
+        "content": "現在 福祉用具の介入なし\n手すりの検討し\n\n障害のケアプラン\n要介護４\n家事援助のプラン組んでいる。入れるだけ \n排泄介助 入浴支援 家事援助 身体介助 \n障害福祉のサービスと介護保険のサービス 分けて提供。\n移動支援使用可能。\n\nヘルパー \n施設と連携しながら対応。\n移動支援 希望確認しながら対応。スーパーなど行きましょう。\nーーーーーーー\n介護保険のプラン\n主訴としてリハビリしていきたい。\nヘルニア 脊柱菅狭窄症。\n歩行器自分の物がある。生活動作の訓練 乗り移り気をつけて行きましょう\nベッド 車椅子 歩行器 自分の物。\n\n手すりについては比較的どこでも設置できるような ポール型の手すりです。\n生活動線やトイレの中に設置可能です\n一旦おためしで納品しお使い頂いて確定させる。",
+        "usageCategory": "介護保険レンタル"
       }
     ],
     "changeRecords": [
+      {
+        "id": "1798203154489",
+        "recordDate": "2026-12-25",
+        "office": "福岡（Lichi）",
+        "infoType": "解約",
+        "recorder": "栄",
+        "usageCategory": "介護保険レンタル",
+        "billingStartDateNew": "",
+        "billingStopDateCancel": "2026-12-20",
+        "billingStopDateHospital": "",
+        "wholesalerStopContactStatus": "未対応",
+        "billingStartDateDischarge": "",
+        "wholesalerResumeContactStatus": "未対応",
+        "demoStartDate": "",
+        "demoEndDate": "",
+        "note": "障がいサービス移行　レンタル終了",
+        "reminder": "なし"
+      },
       {
         "id": "kintone-197-movein-1357",
         "recordDate": "2026-08-27",
@@ -433159,34 +433262,34 @@
     "receiptCheckTarget": true,
     "attributeHistory": [
       {
+        "id": "hist-1788167755493-base-btozx",
         "value": "ー",
         "effectiveFrom": "",
         "field": "careSupportOffice",
-        "recordedAt": "2026-08-31T09:15:55.493Z",
-        "id": "hist-1788167755493-base-btozx",
-        "note": "記録開始前の値"
+        "note": "記録開始前の値",
+        "recordedAt": "2026-08-31T09:15:55.493Z"
       },
       {
         "field": "careSupportOffice",
         "id": "hist-1788167755493-1p9g8",
-        "value": "あおぞら介護ステーション福岡介護支援事業所",
         "recordedAt": "2026-08-31T09:15:55.493Z",
+        "value": "あおぞら介護ステーション福岡介護支援事業所",
         "effectiveFrom": "2026-08-27"
       },
       {
-        "field": "receiptCheckTarget",
         "value": "自動判定",
-        "effectiveFrom": "",
-        "note": "記録開始前の値",
         "recordedAt": "2026-08-31T09:16:34.941Z",
+        "effectiveFrom": "",
+        "field": "receiptCheckTarget",
+        "note": "記録開始前の値",
         "id": "hist-1788167794941-base-l2kd1"
       },
       {
-        "id": "hist-1788167794941-jjkgp",
         "effectiveFrom": "2026-08-27",
-        "value": "対象",
         "field": "receiptCheckTarget",
-        "recordedAt": "2026-08-31T09:16:34.941Z"
+        "value": "対象",
+        "recordedAt": "2026-08-31T09:16:34.941Z",
+        "id": "hist-1788167794941-jjkgp"
       }
     ]
   },
@@ -437052,8 +437155,8 @@
     "kaipokeRegistrationStatus": "登録済",
     "insuranceNumber": "",
     "keyPerson": {
-      "contact": "",
       "relationship": "",
+      "contact": "",
       "name": ""
     },
     "careSupportOffice": "あおぞら介護ステーション福岡居宅介護支援事業所",
@@ -437063,45 +437166,82 @@
     "isWelfareEquipmentUser": true,
     "meetings": [
       {
-        "hospital": "",
-        "serviceTicketStatus": "未確認",
-        "date": "2026-12-18",
-        "reminder": "なし",
-        "carePlanStatus": "未確認",
+        "id": "1798184114166",
+        "date": "2026-12-25",
         "office": "鹿児島（ACG）",
-        "attendees": "",
+        "type": "担当者会議（退院時）",
+        "recorder": "杉井 宣太",
         "place": "",
-        "careManager": "片山健二",
-        "summary": "",
-        "id": "1797570419461",
-        "usageCategory": "介護保険レンタル",
-        "type": "その他",
+        "attendees": "",
         "careSupportOffice": "あおぞら介護ステーション福岡居宅介護支援事業所",
+        "careManager": "片山健二",
+        "hospital": "",
         "socialWorker": "",
-        "content": "ベッドマットレス 杖\n相談員 篠原様\n退院日：病院はいつでも可能 ２８が 期限\n月曜日に車椅子 納品する。１４時１５時で納品\nリクライニング車椅子 検討 \n杖 引き上げ\nフレックスボード\n車椅子は病院へ納品\nリハ\n作業療法士\nリハからは介助量軽減 臥床が多い ベッド上多い 車椅子で移動 離床 ３人介助で移乗 疼痛下肢 で介助。\n時間が２時間程。後は疲労多い 軟菜の食事 健側で可能。\nこぼすのは少ない \n更衣動作 全介助ですトイレ動作 オムツで実施。ナースコール自分で押せる。\nコミュニケーション可能\n高圧的な発言もいたい時はある。\nCM→移乗に関して 全介助で 協力動作ない。\n疼痛ひどい 右の足まっすぐに保つように介助\n全荷重OKだが 疼痛訴えで立位出来ていない。\nドクター的にはOK 気持ちの問題かも\nポジショニングは実施していない。\n移動は全介助。フルフラット\nベッドのマットレス 普通型問題無し。\n小松専務\n股関節可動域は問題無し 怖い 痛いな感じです\n動かした時のイメージかなと考察。リハ継続予定\n離床を促します。\n薬情 共有す。１０月末 手術 退院後はリハメイン。\n施設\n入浴 介助量多いかと思います ストレッチャーで入浴。\n全介助\n",
-        "recorder": "杉井 宣太"
+        "usageCategory": "介護保険レンタル",
+        "carePlanStatus": "未確認",
+        "serviceTicketStatus": "未確認",
+        "content": "リクライニング車椅子 追加\nサイドテーブル 追加\nフレックスボード 追加 \n杖 など引き上げ\n\n",
+        "reminder": "なし",
+        "summary": ""
       },
       {
-        "type": "担当者会議（更新）",
-        "serviceTicketStatus": "未確認",
-        "socialWorker": "",
         "carePlanStatus": "未確認",
-        "reminder": "なし",
         "hospital": "",
-        "attendees": "本人様 片山CM、看護今里さん、山本施設長、福祉用具杉井",
-        "content": "リハビリ追加だが、外に出たい。\n本人様\nそんなところより移動したい。\n近くにコンビニなどあるとこ希望。\n店じゃなくて 家の近くがいい。ここはリハビリするところ。そうじゃない何回も聞いた。\nとにかく家に帰りたい。治らない。\n\nリハビリ\n専門職の理学療法士 が訪問水曜土曜 言語聴覚士STも今後可能です。\n福祉用具 \n変更無し 現在のサービス内容の確認。\n継続利用。",
-        "recorder": "杉井",
-        "careManager": "片山健二",
+        "summary": "",
+        "id": "1797570419461",
+        "recorder": "杉井 宣太",
         "office": "鹿児島（ACG）",
-        "date": "2026-08-19",
-        "careSupportOffice": "あおぞら介護ステーション福岡居宅介護支援事業所",
-        "place": "",
-        "id": "1787119686472",
         "usageCategory": "介護保険レンタル",
+        "place": "",
+        "content": "ベッドマットレス 杖\n相談員 篠原様\n退院日：病院はいつでも可能 ２８が 期限\n月曜日に車椅子 納品する。１４時１５時で納品\nリクライニング車椅子 検討 \n杖 引き上げ\nフレックスボード\n車椅子は病院へ納品\nリハ\n作業療法士\nリハからは介助量軽減 臥床が多い ベッド上多い 車椅子で移動 離床 ３人介助で移乗 疼痛下肢 で介助。\n時間が２時間程。後は疲労多い 軟菜の食事 健側で可能。\nこぼすのは少ない \n更衣動作 全介助ですトイレ動作 オムツで実施。ナースコール自分で押せる。\nコミュニケーション可能\n高圧的な発言もいたい時はある。\nCM→移乗に関して 全介助で 協力動作ない。\n疼痛ひどい 右の足まっすぐに保つように介助\n全荷重OKだが 疼痛訴えで立位出来ていない。\nドクター的にはOK 気持ちの問題かも\nポジショニングは実施していない。\n移動は全介助。フルフラット\nベッドのマットレス 普通型問題無し。\n小松専務\n股関節可動域は問題無し 怖い 痛いな感じです\n動かした時のイメージかなと考察。リハ継続予定\n離床を促します。\n薬情 共有す。１０月末 手術 退院後はリハメイン。\n施設\n入浴 介助量多いかと思います ストレッチャーで入浴。\n全介助\n",
+        "serviceTicketStatus": "未確認",
+        "reminder": "なし",
+        "date": "2026-12-18",
+        "type": "その他",
+        "careSupportOffice": "あおぞら介護ステーション福岡居宅介護支援事業所",
+        "careManager": "片山健二",
+        "socialWorker": "",
+        "attendees": ""
+      },
+      {
+        "careSupportOffice": "あおぞら介護ステーション福岡居宅介護支援事業所",
+        "usageCategory": "介護保険レンタル",
+        "content": "リハビリ追加だが、外に出たい。\n本人様\nそんなところより移動したい。\n近くにコンビニなどあるとこ希望。\n店じゃなくて 家の近くがいい。ここはリハビリするところ。そうじゃない何回も聞いた。\nとにかく家に帰りたい。治らない。\n\nリハビリ\n専門職の理学療法士 が訪問水曜土曜 言語聴覚士STも今後可能です。\n福祉用具 \n変更無し 現在のサービス内容の確認。\n継続利用。",
+        "reminder": "なし",
+        "attendees": "本人様 片山CM、看護今里さん、山本施設長、福祉用具杉井",
+        "date": "2026-08-19",
+        "carePlanStatus": "未確認",
+        "serviceTicketStatus": "未確認",
+        "office": "鹿児島（ACG）",
+        "careManager": "片山健二",
+        "id": "1787119686472",
+        "type": "担当者会議（更新）",
+        "socialWorker": "",
+        "recorder": "杉井",
+        "place": "",
+        "hospital": "",
         "summary": ""
       }
     ],
     "changeRecords": [
+      {
+        "id": "1798185121864",
+        "recordDate": "2026-12-25",
+        "office": "福岡（Lichi）",
+        "infoType": "変更あり",
+        "recorder": "杉井 宣太",
+        "usageCategory": "介護保険レンタル",
+        "billingStartDateNew": "",
+        "billingStopDateCancel": "",
+        "billingStopDateHospital": "",
+        "wholesalerStopContactStatus": "未対応",
+        "billingStartDateDischarge": "",
+        "wholesalerResumeContactStatus": "未対応",
+        "demoStartDate": "",
+        "demoEndDate": "",
+        "note": "退院し担当者会議\n車椅子の機種変更でリクライニング車椅子へ\nサイドテーブルの追加\n移乗の時のフレックスボードの3点追加 ",
+        "reminder": "なし"
+      },
       {
         "id": "kintone-197-movein-1332",
         "recordDate": "2026-07-30",
@@ -437134,7 +437274,7 @@
       },
       {
         "id": "kintone-184-discharge-978",
-        "recordDate": "9999-12-31",
+        "recordDate": "2026-12-25",
         "office": "鹿児島（ACG）",
         "infoType": "退院（サービス開始）",
         "recorder": "kintone自動連携",
@@ -437142,7 +437282,7 @@
         "billingStopDateCancel": "",
         "billingStopDateHospital": "",
         "wholesalerStopContactStatus": "未対応",
-        "billingStartDateDischarge": "9999-12-31",
+        "billingStartDateDischarge": "2026-12-25",
         "wholesalerResumeContactStatus": "未対応",
         "usageCategory": "介護保険レンタル",
         "note": "kintoneアプリID 184から自動連携（レコード番号: 978）"
@@ -437252,78 +437392,78 @@
     "attributeHistory": [
       {
         "recordedAt": "2026-08-04T09:12:02.441Z",
-        "effectiveFrom": "",
+        "note": "記録開始前の値",
         "id": "hist-1785834722441-base-eyplh",
+        "effectiveFrom": "",
         "field": "office",
-        "value": "鹿児島（ACG）",
-        "note": "記録開始前の値"
+        "value": "鹿児島（ACG）"
       },
       {
-        "value": "福岡（Lichi）",
-        "effectiveFrom": "2026-07-30",
-        "recordedAt": "2026-08-04T09:12:02.441Z",
         "id": "hist-1785834722441-12q4y",
-        "field": "office"
+        "field": "office",
+        "recordedAt": "2026-08-04T09:12:02.441Z",
+        "effectiveFrom": "2026-07-30",
+        "value": "福岡（Lichi）"
       },
       {
-        "field": "receiptCheckTarget",
-        "recordedAt": "2026-08-04T09:12:23.520Z",
         "id": "hist-1785834743520-base-1lm9a",
         "effectiveFrom": "",
         "note": "記録開始前の値",
-        "value": "自動判定"
+        "value": "自動判定",
+        "recordedAt": "2026-08-04T09:12:23.520Z",
+        "field": "receiptCheckTarget"
       },
       {
-        "recordedAt": "2026-08-04T09:12:23.521Z",
         "id": "hist-1785834743521-72ile",
-        "field": "receiptCheckTarget",
+        "effectiveFrom": "2026-07-30",
+        "recordedAt": "2026-08-04T09:12:23.521Z",
         "value": "対象",
-        "effectiveFrom": "2026-07-30"
+        "field": "receiptCheckTarget"
       },
       {
-        "value": "申請中",
-        "effectiveFrom": "",
-        "id": "hist-1785834766934-base-ck3fa",
         "note": "記録開始前の値",
-        "field": "careLevel",
-        "recordedAt": "2026-08-04T09:12:46.934Z"
-      },
-      {
-        "field": "careLevel",
-        "effectiveFrom": "2026-07-30",
-        "id": "hist-1785834766934-rgvnd",
         "recordedAt": "2026-08-04T09:12:46.934Z",
-        "value": "要介護3"
-      },
-      {
-        "recordedAt": "2026-08-04T09:14:08.670Z",
-        "id": "hist-1785834848670-base-neocb",
-        "field": "careSupportOffice",
-        "effectiveFrom": "",
-        "value": "ー",
-        "note": "記録開始前の値"
-      },
-      {
-        "effectiveFrom": "2026-07-30",
-        "field": "careSupportOffice",
-        "value": "あおぞら介護ステーション福岡居宅介護支援事業所",
-        "id": "hist-1785834848670-mi7mi",
-        "recordedAt": "2026-08-04T09:14:08.670Z"
-      },
-      {
-        "value": "ー",
-        "recordedAt": "2026-08-04T09:14:33.184Z",
-        "id": "hist-1785834873184-base-yi50j",
-        "note": "記録開始前の値",
-        "field": "careManager",
+        "id": "hist-1785834766934-base-ck3fa",
+        "value": "申請中",
+        "field": "careLevel",
         "effectiveFrom": ""
       },
       {
-        "field": "careManager",
         "effectiveFrom": "2026-07-30",
+        "field": "careLevel",
+        "recordedAt": "2026-08-04T09:12:46.934Z",
+        "value": "要介護3",
+        "id": "hist-1785834766934-rgvnd"
+      },
+      {
+        "note": "記録開始前の値",
+        "effectiveFrom": "",
+        "value": "ー",
+        "recordedAt": "2026-08-04T09:14:08.670Z",
+        "field": "careSupportOffice",
+        "id": "hist-1785834848670-base-neocb"
+      },
+      {
+        "value": "あおぞら介護ステーション福岡居宅介護支援事業所",
+        "field": "careSupportOffice",
+        "recordedAt": "2026-08-04T09:14:08.670Z",
+        "effectiveFrom": "2026-07-30",
+        "id": "hist-1785834848670-mi7mi"
+      },
+      {
+        "note": "記録開始前の値",
+        "effectiveFrom": "",
+        "field": "careManager",
         "recordedAt": "2026-08-04T09:14:33.184Z",
+        "value": "ー",
+        "id": "hist-1785834873184-base-yi50j"
+      },
+      {
+        "value": "片山健二",
+        "field": "careManager",
         "id": "hist-1785834873184-4sxi6",
-        "value": "片山健二"
+        "effectiveFrom": "2026-07-30",
+        "recordedAt": "2026-08-04T09:14:33.184Z"
       }
     ]
   },
@@ -439278,7 +439418,7 @@
     "insuranceCardStatus": "",
     "burdenProportionCertificateStatus": "",
     "currentStatus": "施設入居中",
-    "paymentType": "非生保",
+    "paymentType": "生保",
     "billingCategory": "",
     "kaipokeRegistrationStatus": "未登録",
     "insuranceNumber": "",
@@ -439294,61 +439434,61 @@
     "isWelfareEquipmentUser": true,
     "meetings": [
       {
-        "usageCategory": "介護保険レンタル",
+        "careSupportOffice": "春の日ケアプラン",
         "attendees": "キラリ薬局さん、訪問看護坂田さん、ヘルパー大西さん、浜平CM、福祉用具杉井",
+        "summary": "",
+        "date": "2026-09-10",
+        "carePlanStatus": "未確認",
+        "recorder": "杉井 宣太",
+        "place": "",
+        "socialWorker": "",
+        "type": "担当者会議（新規）",
+        "serviceTicketStatus": "未確認",
+        "hospital": "",
+        "careManager": "浜平ケアマネ",
+        "office": "鹿児島（ACG）",
+        "reminder": "なし",
+        "usageCategory": "介護保険レンタル",
+        "content": "１０４６\n転倒骨折 危ないため施設入居\nヘルパー\n週2回 訪問し掃除洗濯シーツ交換。なれるう声掛け行っていきます。（火）（金）\nデイ\n入浴 レク テレビ 皆と居る空間で過ごす週４回 \n訪問看護 週一回\n自宅の頃から介入 身体の観察\n夜間の時看護師不在のときに 訪問看護対応。\n薬局\n配薬 木曜日。臨時の薬あれば対応いたします。\n\n福祉用具\n最初に聞き取りしていた福祉用具変更あり。\n車椅子がリクライニングに変更\n車椅子日常的に使用する物ですので、不具合や汚染 摩耗ありましたら交換対応いたします\n同じく ベッドマットレスも対応いたします\n区分変更について\n現在要介護１。\n１０月の料金 自費になりそうです。",
+        "id": "1789005943164"
+      },
+      {
+        "carePlanStatus": "未確認",
+        "serviceTicketStatus": "未確認",
+        "date": "2026-09-07",
+        "socialWorker": "",
+        "content": "入院時は背中の痛みありギャッジアップ10度、食事はベッド上、痛み止め服用し痛みがなきなった。排泄オムツ内。夜間は安眠（服薬）。危険行動はない、動けるようになってセクハラ行為がでてきた。\n※特殊寝台（3モーター）車いす（自走式）車いす用クッション、サイドテーブル、？離床センサー、165ｃｍ、70ｋｇ、マットレス通常\n区分変更検討中、口腔ケア嫌がる、尿量多い、下剤効かない場合には浣腸、保清嫌がる、難聴あり意思疎通はできる、",
+        "office": "鹿児島（ACG）",
+        "recorder": "栄",
+        "hospital": "二日市済生会病院",
+        "careManager": "浜平ケアマネ",
+        "type": "カンファレンス時",
+        "summary": "",
+        "id": "1788742625823",
+        "reminder": "なし",
+        "usageCategory": "介護保険レンタル",
+        "attendees": "春の日ケアプラン波平CMイタヤマCM、SW、",
+        "place": "",
+        "careSupportOffice": "春の日ケアプラン"
+      },
+      {
+        "date": "2026-08-06",
+        "usageCategory": "介護保険レンタル",
+        "carePlanStatus": "未確認",
+        "office": "鹿児島（ACG）",
+        "attendees": "ご本人様、浜平CM、山本ブロック長",
+        "careManager": "",
+        "summary": "",
+        "place": "",
+        "serviceTicketStatus": "未確認",
+        "reminder": "なし",
+        "careSupportOffice": "",
         "socialWorker": "",
         "hospital": "",
-        "summary": "",
-        "reminder": "なし",
-        "place": "",
-        "serviceTicketStatus": "未確認",
-        "careSupportOffice": "春の日ケアプラン",
-        "recorder": "杉井 宣太",
-        "carePlanStatus": "未確認",
-        "date": "2026-09-10",
-        "content": "１０４６\n転倒骨折 危ないため施設入居\nヘルパー\n週2回 訪問し掃除洗濯シーツ交換。なれるう声掛け行っていきます。（火）（金）\nデイ\n入浴 レク テレビ 皆と居る空間で過ごす週４回 \n訪問看護 週一回\n自宅の頃から介入 身体の観察\n夜間の時看護師不在のときに 訪問看護対応。\n薬局\n配薬 木曜日。臨時の薬あれば対応いたします。\n\n福祉用具\n最初に聞き取りしていた福祉用具変更あり。\n車椅子がリクライニングに変更\n車椅子日常的に使用する物ですので、不具合や汚染 摩耗ありましたら交換対応いたします\n同じく ベッドマットレスも対応いたします\n区分変更について\n現在要介護１。\n１０月の料金 自費になりそうです。",
-        "careManager": "浜平ケアマネ",
-        "id": "1789005943164",
-        "office": "鹿児島（ACG）",
-        "type": "担当者会議（新規）"
-      },
-      {
-        "place": "",
-        "hospital": "二日市済生会病院",
-        "id": "1788742625823",
-        "summary": "",
-        "office": "鹿児島（ACG）",
-        "reminder": "なし",
-        "socialWorker": "",
-        "serviceTicketStatus": "未確認",
-        "recorder": "栄",
-        "careManager": "浜平ケアマネ",
-        "careSupportOffice": "春の日ケアプラン",
-        "carePlanStatus": "未確認",
-        "attendees": "春の日ケアプラン波平CMイタヤマCM、SW、",
-        "type": "カンファレンス時",
-        "content": "入院時は背中の痛みありギャッジアップ10度、食事はベッド上、痛み止め服用し痛みがなきなった。排泄オムツ内。夜間は安眠（服薬）。危険行動はない、動けるようになってセクハラ行為がでてきた。\n※特殊寝台（3モーター）車いす（自走式）車いす用クッション、サイドテーブル、？離床センサー、165ｃｍ、70ｋｇ、マットレス通常\n区分変更検討中、口腔ケア嫌がる、尿量多い、下剤効かない場合には浣腸、保清嫌がる、難聴あり意思疎通はできる、",
-        "usageCategory": "介護保険レンタル",
-        "date": "2026-09-07"
-      },
-      {
-        "office": "鹿児島（ACG）",
-        "socialWorker": "",
-        "summary": "",
-        "recorder": "栄",
-        "place": "",
-        "date": "2026-08-06",
-        "type": "カンファレンス時",
-        "careSupportOffice": "",
-        "careManager": "",
         "id": "1785981177831",
         "content": "油山入居予定\nご自宅では\n※特殊寝台、特殊寝台付属品（マットレス、介助バー）、多点杖、車いす定期に自費R\n\nヘルパーを支払いできないので1回にした→保護課から却下\nサービス回数を正規にして支払えない事を示したあと再申請\n座位保持10分　排尿排便は常時、紙おむつ内。入浴月1回、週1回清拭",
-        "hospital": "",
-        "carePlanStatus": "未確認",
-        "usageCategory": "介護保険レンタル",
-        "serviceTicketStatus": "未確認",
-        "attendees": "ご本人様、浜平CM、山本ブロック長",
-        "reminder": "なし"
+        "recorder": "栄",
+        "type": "カンファレンス時"
       }
     ],
     "changeRecords": [
@@ -439470,64 +439610,79 @@
     "insuranceRentalBillingTotal": 28420,
     "attributeHistory": [
       {
-        "id": "hist-1793147147761-base-b9ibk",
-        "note": "記録開始前の値",
-        "field": "facilityName",
-        "recordedAt": "2026-10-28T00:25:47.761Z",
         "value": "ー",
-        "effectiveFrom": ""
-      },
-      {
-        "value": "油山",
-        "id": "hist-1793147147761-ij0l5",
-        "effectiveFrom": "2026-10-28",
-        "recordedAt": "2026-10-28T00:25:47.761Z",
-        "field": "facilityName"
-      },
-      {
-        "field": "roomNumber",
-        "id": "hist-1793147178404-base-y73kr",
         "effectiveFrom": "",
-        "value": "ー",
-        "recordedAt": "2026-10-28T00:26:18.404Z",
+        "field": "facilityName",
+        "id": "hist-1793147147761-base-b9ibk",
+        "recordedAt": "2026-10-28T00:25:47.761Z",
         "note": "記録開始前の値"
       },
       {
-        "field": "roomNumber",
-        "id": "hist-1793147178404-y5gtc",
-        "recordedAt": "2026-10-28T00:26:18.404Z",
+        "recordedAt": "2026-10-28T00:25:47.761Z",
         "effectiveFrom": "2026-10-28",
-        "value": "1046"
+        "field": "facilityName",
+        "value": "油山",
+        "id": "hist-1793147147761-ij0l5"
       },
       {
-        "id": "hist-1795067344195-base-puebp",
-        "field": "careSupportOffice",
+        "value": "ー",
+        "id": "hist-1793147178404-base-y73kr",
+        "field": "roomNumber",
+        "recordedAt": "2026-10-28T00:26:18.404Z",
+        "effectiveFrom": "",
+        "note": "記録開始前の値"
+      },
+      {
+        "recordedAt": "2026-10-28T00:26:18.404Z",
+        "effectiveFrom": "2026-10-28",
+        "field": "roomNumber",
+        "value": "1046",
+        "id": "hist-1793147178404-y5gtc"
+      },
+      {
         "value": "春の日ケアプラン",
+        "note": "記録開始前の値",
         "effectiveFrom": "",
         "recordedAt": "2026-11-19T05:49:04.195Z",
-        "note": "記録開始前の値"
+        "id": "hist-1795067344195-base-puebp",
+        "field": "careSupportOffice"
       },
       {
-        "id": "hist-1795067344195-lg0fn",
+        "effectiveFrom": "2026-09-10",
         "field": "careSupportOffice",
-        "value": "ケアプラン樅の木",
-        "effectiveFrom": "2026-09-10",
-        "recordedAt": "2026-11-19T05:49:04.195Z"
+        "recordedAt": "2026-11-19T05:49:04.195Z",
+        "id": "hist-1795067344195-lg0fn",
+        "value": "ケアプラン樅の木"
       },
       {
-        "id": "hist-1795067369411-base-zxicx",
-        "field": "careManager",
-        "value": "浜平ケアマネ",
-        "effectiveFrom": "",
         "recordedAt": "2026-11-19T05:49:29.411Z",
+        "note": "記録開始前の値",
+        "field": "careManager",
+        "effectiveFrom": "",
+        "value": "浜平ケアマネ",
+        "id": "hist-1795067369411-base-zxicx"
+      },
+      {
+        "field": "careManager",
+        "effectiveFrom": "2026-09-10",
+        "id": "hist-1795067369411-fnpub",
+        "value": "諫山菜津子",
+        "recordedAt": "2026-11-19T05:49:29.411Z"
+      },
+      {
+        "id": "hist-1798176660746-base-nvm6v",
+        "field": "paymentType",
+        "value": "非生保",
+        "effectiveFrom": "",
+        "recordedAt": "2026-12-25T05:31:00.746Z",
         "note": "記録開始前の値"
       },
       {
-        "id": "hist-1795067369411-fnpub",
-        "field": "careManager",
-        "value": "諫山菜津子",
-        "effectiveFrom": "2026-09-10",
-        "recordedAt": "2026-11-19T05:49:29.411Z"
+        "id": "hist-1798176660746-ikssf",
+        "field": "paymentType",
+        "value": "生保",
+        "effectiveFrom": "2026-11-10",
+        "recordedAt": "2026-12-25T05:31:00.746Z"
       }
     ]
   },
@@ -454903,8 +455058,8 @@
     "insuranceNumber": "",
     "keyPerson": {
       "contact": "",
-      "relationship": "",
-      "name": ""
+      "name": "",
+      "relationship": ""
     },
     "careSupportOffice": "あおぞら介護ステーション福岡居宅介護支援事業所",
     "careManager": "黒岩ｃｍ",
@@ -454913,45 +455068,63 @@
     "isWelfareEquipmentUser": true,
     "meetings": [
       {
+        "date": "2026-10-31",
+        "hospital": "",
+        "id": "1793423251276",
+        "socialWorker": "",
+        "attendees": "本人様、息子様、相談員 先生、ヘルパー西山さん、福祉用具杉井",
+        "usageCategory": "介護保険レンタル",
         "recorder": "杉井 宣太",
         "careManager": "",
-        "summary": "",
-        "socialWorker": "",
-        "hospital": "",
+        "office": "鹿児島（ACG）",
         "carePlanStatus": "未確認",
-        "type": "担当者会議（新規）",
-        "content": "ベッド、マットレス、介助バー、歩行器。\n\n単発の車椅子レンタルは3000円程、\n歩行器 合わなければ交換対応、汚れや劣化ありましたらレンタル商品でので交換いたします。\nベッド操作わからないことあればお聞きください。\n\n ヘルパー\nシーツ交換居室の清掃 整頓。体調不良の場合は清拭対応いたします。\n相談員\n心不全 廃用症候群、ALS心不全考慮とADL向上 落ちないように動いていきましょう。\n月2回 訪問。365日対応可能です。\n薬局\n毎週訪問 大下様\n緊急の対応も可能です。\n看護 今里さん\n医療的な処理 ドクターと連携。\n週3回、3回の内1回はリハビリで介入。\nADL 健康観察していきます。\n医療保険などの活用して今後対応。\n夜間 転倒 など急用などあれば訪問看護が対応。\n24時間。\n口町さん デイ。\n午前中はお風呂 レク。\n午後もレク カラオケ 塗り絵など おやつなど。",
+        "summary": "",
         "careSupportOffice": "",
-        "date": "2026-10-31",
-        "attendees": "本人様、息子様、相談員 先生、ヘルパー西山さん、福祉用具杉井",
-        "serviceTicketStatus": "未確認",
         "place": "",
-        "usageCategory": "介護保険レンタル",
-        "id": "1793423251276",
         "reminder": "なし",
-        "office": "鹿児島（ACG）"
+        "content": "ベッド、マットレス、介助バー、歩行器。\n\n単発の車椅子レンタルは3000円程、\n歩行器 合わなければ交換対応、汚れや劣化ありましたらレンタル商品でので交換いたします。\nベッド操作わからないことあればお聞きください。\n\n ヘルパー\nシーツ交換居室の清掃 整頓。体調不良の場合は清拭対応いたします。\n相談員\n心不全 廃用症候群、ALS心不全考慮とADL向上 落ちないように動いていきましょう。\n月2回 訪問。365日対応可能です。\n薬局\n毎週訪問 大下様\n緊急の対応も可能です。\n看護 今里さん\n医療的な処理 ドクターと連携。\n週3回、3回の内1回はリハビリで介入。\nADL 健康観察していきます。\n医療保険などの活用して今後対応。\n夜間 転倒 など急用などあれば訪問看護が対応。\n24時間。\n口町さん デイ。\n午前中はお風呂 レク。\n午後もレク カラオケ 塗り絵など おやつなど。",
+        "type": "担当者会議（新規）",
+        "serviceTicketStatus": "未確認"
       },
       {
-        "careSupportOffice": "",
-        "type": "カンファレンス時",
-        "date": "2026-10-14",
-        "carePlanStatus": "未確認",
-        "reminder": "なし",
-        "office": "鹿児島（ACG）",
-        "id": "1791955260033",
-        "socialWorker": "",
-        "summary": "",
         "serviceTicketStatus": "未確認",
-        "content": "・ベッド ２  左\n・マットレスｃ３  普通\n・介助バー \n・歩行器 馬蹄形\n（自分の杖）\n状態\n身の回り  自立 うったえありお手伝い\n起き上がり 立ち上がる可能 \n歩行器で移動 膝折れ無し\n筋力の運動 立位での移動。\nしぶつの杖で 補助で５０ｍ可能\n\n補助食飲んでいる、これが出来ないと少々依存あり。\nポテンシャルあるがお手伝いを頼み。不安が少々見られる。環境に慣れたら普通に過ごせる感じ。\n吸入。痰が出にくい為。受け入れある。\nベッド上で動作可能。お茶飲んだりなど。日々に村がある。\n坂田さん\nむらについて \n明確に不安など訴えはないが転院の話をしてから見られるようになった。\n同室の方が介助多い方で周りに合わしているのかも。\n要介護２。\n施設では吸入が難しい状況あり。\n片山CM\n移動手段 歩行器や杖 腋窩指示など実生活⇒\nポテンシャルはある 前かがみや視線が下に。足の幅が狭い すり足のように歩く。なかれば危ない。\n馬蹄型のヤツ。\n転倒歴は無し 動かないような感じです。ドア開ける練習もなかなかしない。\nお手洗い ナースコール 押すが 下げて待ったりしている。尿意便意あり\n不要な状況ですが、まわりの方からの助言で着用。\n日中の過ごし方⇒リハ以外は塗り絵 脳トレドリル渡しているが、していない 声掛けすればチャレンジするような事がある。グランドゴルフなどが趣味で活動的 負けず嫌い性格です。\nアレルギー 無し 痰に付いて ゴホゴホと出しづらい ようで吸入。朝昼寝る前に実施。\n歯 義歯です。総入れ歯。\n吸入に関してはドクターと相談。\n",
-        "recorder": "杉井",
-        "usageCategory": "介護保険レンタル",
-        "attendees": "相談員坂元さん 山本さん 松下さん 看護師病院、片山CM、看護 坂田さん、施設今村さん。 福祉用具杉井。",
         "careManager": "",
+        "careSupportOffice": "",
+        "office": "鹿児島（ACG）",
+        "recorder": "杉井",
+        "summary": "",
+        "date": "2026-10-14",
+        "id": "1791955260033",
+        "attendees": "相談員坂元さん 山本さん 松下さん 看護師病院、片山CM、看護 坂田さん、施設今村さん。 福祉用具杉井。",
+        "content": "・ベッド ２  左\n・マットレスｃ３  普通\n・介助バー \n・歩行器 馬蹄形\n（自分の杖）\n状態\n身の回り  自立 うったえありお手伝い\n起き上がり 立ち上がる可能 \n歩行器で移動 膝折れ無し\n筋力の運動 立位での移動。\nしぶつの杖で 補助で５０ｍ可能\n\n補助食飲んでいる、これが出来ないと少々依存あり。\nポテンシャルあるがお手伝いを頼み。不安が少々見られる。環境に慣れたら普通に過ごせる感じ。\n吸入。痰が出にくい為。受け入れある。\nベッド上で動作可能。お茶飲んだりなど。日々に村がある。\n坂田さん\nむらについて \n明確に不安など訴えはないが転院の話をしてから見られるようになった。\n同室の方が介助多い方で周りに合わしているのかも。\n要介護２。\n施設では吸入が難しい状況あり。\n片山CM\n移動手段 歩行器や杖 腋窩指示など実生活⇒\nポテンシャルはある 前かがみや視線が下に。足の幅が狭い すり足のように歩く。なかれば危ない。\n馬蹄型のヤツ。\n転倒歴は無し 動かないような感じです。ドア開ける練習もなかなかしない。\nお手洗い ナースコール 押すが 下げて待ったりしている。尿意便意あり\n不要な状況ですが、まわりの方からの助言で着用。\n日中の過ごし方⇒リハ以外は塗り絵 脳トレドリル渡しているが、していない 声掛けすればチャレンジするような事がある。グランドゴルフなどが趣味で活動的 負けず嫌い性格です。\nアレルギー 無し 痰に付いて ゴホゴホと出しづらい ようで吸入。朝昼寝る前に実施。\n歯 義歯です。総入れ歯。\n吸入に関してはドクターと相談。\n",
         "hospital": "",
-        "place": ""
+        "place": "",
+        "usageCategory": "介護保険レンタル",
+        "carePlanStatus": "未確認",
+        "socialWorker": "",
+        "type": "カンファレンス時",
+        "reminder": "なし"
       }
     ],
     "changeRecords": [
+      {
+        "id": "1798199758486",
+        "recordDate": "2026-12-03",
+        "office": "福岡（Lichi）",
+        "infoType": "デモ",
+        "recorder": "栄",
+        "usageCategory": "介護保険レンタル",
+        "billingStartDateNew": "",
+        "billingStopDateCancel": "",
+        "billingStopDateHospital": "",
+        "wholesalerStopContactStatus": "未対応",
+        "billingStartDateDischarge": "",
+        "wholesalerResumeContactStatus": "未対応",
+        "demoStartDate": "2026-12-03",
+        "demoEndDate": "",
+        "note": "ネクストコア・マルチＨＢ介助型　ＮＥＸＴ－４１Ｂ ＨＢ（ブルー）",
+        "reminder": "なし"
+      },
       {
         "id": "kintone-197-movein-1453",
         "recordDate": "2026-10-31",
@@ -455037,71 +455210,71 @@
     "insuranceRentalBillingTotal": 7130,
     "attributeHistory": [
       {
-        "note": "記録開始前の値",
-        "value": "ー",
+        "id": "hist-1793423921519-base-e85an",
         "recordedAt": "2026-10-31T05:18:41.519Z",
+        "note": "記録開始前の値",
         "field": "facilityName",
-        "effectiveFrom": "",
-        "id": "hist-1793423921519-base-e85an"
+        "value": "ー",
+        "effectiveFrom": ""
       },
       {
         "recordedAt": "2026-10-31T05:18:41.519Z",
         "id": "hist-1793423921519-swi6j",
+        "field": "facilityName",
         "value": "野芥",
-        "effectiveFrom": "2026-10-31",
-        "field": "facilityName"
+        "effectiveFrom": "2026-10-31"
       },
       {
         "field": "roomNumber",
-        "id": "hist-1793423928319-base-wizk4",
-        "value": "ー",
         "recordedAt": "2026-10-31T05:18:48.319Z",
+        "effectiveFrom": "",
         "note": "記録開始前の値",
+        "value": "ー",
+        "id": "hist-1793423928319-base-wizk4"
+      },
+      {
+        "id": "hist-1793423928319-01iyp",
+        "field": "roomNumber",
+        "recordedAt": "2026-10-31T05:18:48.319Z",
+        "value": " 2073",
+        "effectiveFrom": "2026-10-31"
+      },
+      {
+        "recordedAt": "2026-10-31T05:18:52.282Z",
+        "field": "careSupportOffice",
+        "id": "hist-1793423932281-base-u97dh",
+        "effectiveFrom": "",
+        "note": "記録開始前の値",
+        "value": "ー"
+      },
+      {
+        "effectiveFrom": "2026-10-31",
+        "value": "あおぞら介護ステーション福岡居宅介護支援事業所",
+        "id": "hist-1793423932282-85oxv",
+        "recordedAt": "2026-10-31T05:18:52.282Z",
+        "field": "careSupportOffice"
+      },
+      {
+        "recordedAt": "2026-10-31T05:19:06.491Z",
+        "note": "記録開始前の値",
+        "id": "hist-1793423946491-base-v6jnw",
+        "field": "careManager",
+        "value": "ー",
         "effectiveFrom": ""
       },
       {
-        "recordedAt": "2026-10-31T05:18:48.319Z",
-        "field": "roomNumber",
         "effectiveFrom": "2026-10-31",
-        "id": "hist-1793423928319-01iyp",
-        "value": " 2073"
-      },
-      {
-        "recordedAt": "2026-10-31T05:18:52.282Z",
-        "id": "hist-1793423932281-base-u97dh",
-        "effectiveFrom": "",
-        "field": "careSupportOffice",
-        "note": "記録開始前の値",
-        "value": "ー"
-      },
-      {
-        "field": "careSupportOffice",
-        "recordedAt": "2026-10-31T05:18:52.282Z",
-        "id": "hist-1793423932282-85oxv",
-        "value": "あおぞら介護ステーション福岡居宅介護支援事業所",
-        "effectiveFrom": "2026-10-31"
-      },
-      {
-        "note": "記録開始前の値",
-        "recordedAt": "2026-10-31T05:19:06.491Z",
-        "field": "careManager",
-        "effectiveFrom": "",
-        "id": "hist-1793423946491-base-v6jnw",
-        "value": "ー"
-      },
-      {
-        "field": "careManager",
-        "id": "hist-1793423946491-dx5ez",
         "value": "黒岩ｃｍ",
+        "id": "hist-1793423946491-dx5ez",
         "recordedAt": "2026-10-31T05:19:06.491Z",
-        "effectiveFrom": "2026-10-31"
+        "field": "careManager"
       },
       {
-        "value": "田村",
         "field": "facilityName",
+        "id": "hist-1793424772284-e066c",
         "recordedAt": "2026-10-31T05:32:52.284Z",
         "effectiveFrom": "2026-10-31",
-        "id": "hist-1793424772284-e066c"
+        "value": "田村"
       }
     ]
   },
@@ -464045,9 +464218,9 @@
     "kaipokeRegistrationStatus": "未登録",
     "insuranceNumber": "",
     "keyPerson": {
+      "name": "",
       "relationship": "",
-      "contact": "",
-      "name": ""
+      "contact": ""
     },
     "careSupportOffice": "",
     "careManager": "",
@@ -464056,45 +464229,63 @@
     "isWelfareEquipmentUser": false,
     "meetings": [
       {
-        "id": "1796103133408",
-        "date": "2026-12-01",
-        "office": "鹿児島（ACG）",
-        "type": "担当者会議（新規）",
-        "recorder": "杉井 宣太",
-        "place": "",
-        "attendees": "佐藤CM、本人様、施設 神崎さん、訪問診療、きらり薬局 平山さん、訪問看護 小松さん、ヘルパー大西さん、福祉用具 杉井 宣太",
-        "careSupportOffice": "",
-        "careManager": "",
-        "hospital": "",
-        "socialWorker": "",
-        "usageCategory": "介護保険レンタル",
-        "carePlanStatus": "未確認",
-        "serviceTicketStatus": "未確認",
-        "content": "風呂で転倒。ショートステイで入居、今後長く生活するため入居。\n\n施設\nデイで入浴 時間でおやつ 昼ごはんなどレクなどしましょう\n困り事あればお話しください。\n訪問診療\n在宅時代から介入。\n残薬などあったため管理をお願いします \n本人から話聞きながら対応いたします。\n薬局\n薬剤師 ４回訪問 薬 困り事あれば相談。\n訪問看護\n月曜 金曜日 おうもん 体調確認 服薬状況 緊急加算 夜間の緊急訪問 可能です。\n基本 介護保険ですが 体調不良有りましたら 特別指示など対応いたします。\n指示書 本日から。\nヘルパー\n掃除洗濯 シーツ交換など対応いたします\n福祉用具\n視覚 見えない\nベッドマットレス 車椅子。\n毎日使う為汚染などあれば交換いたします。\n体に合わなければ交換変更可能です。おっしゃってください。\n\n夜間の不調があれば⇒ナースコールを押してください。\n",
-        "reminder": "なし",
-        "summary": ""
-      },
-      {
-        "reminder": "なし",
-        "attendees": "看護 村上さん、施設神崎さん 福祉用具 杉井",
-        "office": "鹿児島（ACG）",
-        "type": "カンファレンス時",
-        "recorder": "杉井 宣太",
-        "content": "盲目\n要介護２\n８９歳女性\n看護 村上さん、施設神崎さん 福祉用具 杉井\n\n・２ｍベッド\n・マットレス\n・車椅子 介助\n\n施設⇒\n移動⇒車椅子です、風呂⇒毎日入っている 寒い時は一日おきに入っている。\nご飯⇒常食、アレルギー無し\n悩み⇒膝が痛い\n手すりあれば移動可能とのことでしたが、いかがでしょうか⇒聞きながら、着替えなどは手探りで可能。移乗は軽介助必要。\n自宅では手すりで伝え歩き。軽介助でトイレ移動している。\n看護 \nオムツはパット、自分で可能。\n入浴の事⇒足上げ動作 捕まれば可能。\n内服 マグミットなど内服有り",
-        "date": "2026-11-26",
-        "socialWorker": "",
-        "carePlanStatus": "未確認",
         "serviceTicketStatus": "未確認",
         "summary": "",
+        "content": "風呂で転倒。ショートステイで入居、今後長く生活するため入居。\n\n施設\nデイで入浴 時間でおやつ 昼ごはんなどレクなどしましょう\n困り事あればお話しください。\n訪問診療\n在宅時代から介入。\n残薬などあったため管理をお願いします \n本人から話聞きながら対応いたします。\n薬局\n薬剤師 ４回訪問 薬 困り事あれば相談。\n訪問看護\n月曜 金曜日 おうもん 体調確認 服薬状況 緊急加算 夜間の緊急訪問 可能です。\n基本 介護保険ですが 体調不良有りましたら 特別指示など対応いたします。\n指示書 本日から。\nヘルパー\n掃除洗濯 シーツ交換など対応いたします\n福祉用具\n視覚 見えない\nベッドマットレス 車椅子。\n毎日使う為汚染などあれば交換いたします。\n体に合わなければ交換変更可能です。おっしゃってください。\n\n夜間の不調があれば⇒ナースコールを押してください。\n",
+        "type": "担当者会議（新規）",
+        "office": "鹿児島（ACG）",
+        "carePlanStatus": "未確認",
+        "date": "2026-12-01",
         "careManager": "",
+        "socialWorker": "",
+        "reminder": "なし",
+        "id": "1796103133408",
+        "attendees": "佐藤CM、本人様、施設 神崎さん、訪問診療、きらり薬局 平山さん、訪問看護 小松さん、ヘルパー大西さん、福祉用具 杉井 宣太",
+        "place": "",
+        "usageCategory": "介護保険レンタル",
         "hospital": "",
         "careSupportOffice": "",
+        "recorder": "杉井 宣太"
+      },
+      {
+        "hospital": "",
+        "recorder": "杉井 宣太",
+        "date": "2026-11-26",
+        "reminder": "なし",
+        "type": "カンファレンス時",
+        "careSupportOffice": "",
+        "serviceTicketStatus": "未確認",
+        "attendees": "看護 村上さん、施設神崎さん 福祉用具 杉井",
+        "careManager": "",
+        "summary": "",
         "id": "1795681808706",
+        "content": "盲目\n要介護２\n８９歳女性\n看護 村上さん、施設神崎さん 福祉用具 杉井\n\n・２ｍベッド\n・マットレス\n・車椅子 介助\n\n施設⇒\n移動⇒車椅子です、風呂⇒毎日入っている 寒い時は一日おきに入っている。\nご飯⇒常食、アレルギー無し\n悩み⇒膝が痛い\n手すりあれば移動可能とのことでしたが、いかがでしょうか⇒聞きながら、着替えなどは手探りで可能。移乗は軽介助必要。\n自宅では手すりで伝え歩き。軽介助でトイレ移動している。\n看護 \nオムツはパット、自分で可能。\n入浴の事⇒足上げ動作 捕まれば可能。\n内服 マグミットなど内服有り",
+        "office": "鹿児島（ACG）",
         "place": "",
-        "usageCategory": "介護保険レンタル"
+        "socialWorker": "",
+        "usageCategory": "介護保険レンタル",
+        "carePlanStatus": "未確認"
       }
     ],
     "changeRecords": [
+      {
+        "id": "1798190149603",
+        "recordDate": "2026-12-25",
+        "office": "鹿児島（ACG）",
+        "infoType": "変更あり",
+        "recorder": "杉井 宣太",
+        "usageCategory": "介護保険レンタル",
+        "billingStartDateNew": "",
+        "billingStopDateCancel": "",
+        "billingStopDateHospital": "",
+        "wholesalerStopContactStatus": "未対応",
+        "billingStartDateDischarge": "",
+        "wholesalerResumeContactStatus": "未対応",
+        "demoStartDate": "",
+        "demoEndDate": "",
+        "note": "ベスポジ \nふむふむセンサー\n２点追加 担当者会議 ２８日予定\n日建\n\n福祉用具 単位数になります\n\n① 手すり（ベスポジ-e 基本セット 丸型）\n282単位（141単位）\n┗ TAISコード：00254-000052\n② 徘徊感知器（ＣＡＲＥａｉスタンダードつながるモデル ふむふむセンサーセット）\n585単位（293単位）\n┗ TAISコード：01398-000034\n\n合計：867単位 （半月合計：434単位）\n\nよろしくお願い致します🙇🙇",
+        "reminder": "なし"
+      },
       {
         "id": "kintone-197-movein-1490",
         "recordDate": "2026-12-01",
@@ -466822,13 +467013,13 @@
     "nameKana": "ヨシヅカ カツヨ",
     "birthDate": "1940-07-23",
     "gender": "女性",
-    "facilityName": "",
-    "roomNumber": "",
+    "facilityName": "笑苑",
+    "roomNumber": "104",
     "careLevel": "申請中",
     "copayRate": "1割",
     "insuranceCardStatus": "",
     "burdenProportionCertificateStatus": "",
-    "currentStatus": "在宅",
+    "currentStatus": "施設入居中",
     "paymentType": "非生保",
     "billingCategory": "",
     "kaipokeRegistrationStatus": "未登録",
@@ -466864,7 +467055,8 @@
     "plannedEquipment": [],
     "selectedEquipment": [],
     "startDate": "",
-    "salesRecords": []
+    "salesRecords": [],
+    "location": ""
   },
   {
     "id": "9678",
@@ -467007,7 +467199,23 @@
         "serviceTicketStatus": "未確認"
       }
     ],
-    "changeRecords": [],
+    "changeRecords": [
+      {
+        "id": "kintone-197-movein-1519",
+        "recordDate": "2026-12-24",
+        "office": "鹿児島（ACG）",
+        "infoType": "施設入居新規",
+        "recorder": "kintone自動連携",
+        "billingStartDateNew": "2026-12-24",
+        "billingStopDateCancel": "",
+        "billingStopDateHospital": "",
+        "wholesalerStopContactStatus": "未対応",
+        "billingStartDateDischarge": "",
+        "wholesalerResumeContactStatus": "未対応",
+        "usageCategory": "介護保険レンタル",
+        "note": "kintoneアプリID 197から自動連携（レコード番号: 1519）"
+      }
+    ],
     "plannedEquipment": [],
     "selectedEquipment": [],
     "startDate": "",
@@ -468202,13 +468410,13 @@
     "nameKana": "タチバナ ヒデトシ",
     "birthDate": "1962-11-02",
     "gender": "男性",
-    "facilityName": "",
-    "roomNumber": "",
+    "facilityName": "田村",
+    "roomNumber": "1011",
     "careLevel": "申請中",
     "copayRate": "1割",
     "insuranceCardStatus": "",
     "burdenProportionCertificateStatus": "",
-    "currentStatus": "在宅",
+    "currentStatus": "施設入居中",
     "paymentType": "非生保",
     "billingCategory": "",
     "kaipokeRegistrationStatus": "未登録",
@@ -468507,8 +468715,8 @@
     "gender": "男性",
     "facilityName": "",
     "roomNumber": "",
-    "careLevel": "申請中",
-    "copayRate": "1割",
+    "careLevel": "要介護4",
+    "copayRate": "3割",
     "insuranceCardStatus": "",
     "burdenProportionCertificateStatus": "",
     "currentStatus": "在宅",
@@ -468521,17 +468729,39 @@
       "relationship": "",
       "contact": ""
     },
-    "careSupportOffice": "",
-    "careManager": "",
+    "careSupportOffice": "あおぞら介護ステーション福岡居宅介護支援事業所",
+    "careManager": "佐藤CM",
     "address": "",
     "medicalHistory": "",
     "isWelfareEquipmentUser": false,
-    "meetings": [],
+    "meetings": [
+      {
+        "id": "1798176602535",
+        "date": "2026-12-25",
+        "office": "鹿児島（ACG）",
+        "type": "カンファレンス時",
+        "recorder": "栄",
+        "place": "",
+        "attendees": "",
+        "careSupportOffice": "",
+        "careManager": "",
+        "hospital": "博愛会病院",
+        "socialWorker": "",
+        "usageCategory": "介護保険レンタル",
+        "carePlanStatus": "未確認",
+        "serviceTicketStatus": "未確認",
+        "content": "右麻痺　筋力低下あり\nインスリン　1日3回\nバルーン  抜去予定なし\n医療も介護も３割負担、リハパン、パッド、入浴一部介助、週2回\n※特殊寝台（3モーター左乗り降り）、歩行器（馬蹄型）、センサーマット、164ｃｍ、",
+        "reminder": "なし",
+        "summary": ""
+      }
+    ],
     "changeRecords": [],
     "plannedEquipment": [],
     "selectedEquipment": [],
     "startDate": "",
-    "salesRecords": []
+    "salesRecords": [],
+    "location": "",
+    "attributeHistory": []
   },
   {
     "id": "9718",
@@ -468583,7 +468813,7 @@
     "copayRate": "1割",
     "insuranceCardStatus": "",
     "burdenProportionCertificateStatus": "",
-    "currentStatus": "在宅",
+    "currentStatus": "施設入居中",
     "paymentType": "非生保",
     "billingCategory": "",
     "kaipokeRegistrationStatus": "未登録",
@@ -468600,13 +468830,13 @@
     "isWelfareEquipmentUser": false,
     "meetings": [
       {
-        "id": "1797912076163",
-        "date": "2026-12-22",
+        "id": "1798164336985",
+        "date": "2026-12-25",
         "office": "鹿児島（ACG）",
-        "type": "カンファレンス時",
+        "type": "担当者会議（新規）",
         "recorder": "杉井 宣太",
         "place": "田村",
-        "attendees": "施設神崎管理者、藤村さん 訪問看護 坂田さん  ",
+        "attendees": "施設 神崎管理者 ヘルパー 大西さん 訪問看護 坂田さん 境内科 相談員武田さん、薬局",
         "careSupportOffice": "",
         "careManager": "",
         "hospital": "",
@@ -468614,12 +468844,47 @@
         "usageCategory": "介護保険レンタル",
         "carePlanStatus": "未確認",
         "serviceTicketStatus": "未確認",
-        "content": "１２月２５日金曜日　田村\n若年性アルツハイマー\n経緯\n63歳 男性 要介護３  50代で物忘れ 悪化で現在\n\nベッド 右から\nマットレス ２\n徘徊センサー\n\n威嚇行為 有り 受け入れ難しい。転居。青空へ\nなれるまで 不穏有り 原罪は抵抗等はない様子\n夜間 りょうみんですが 徘徊有り。\nスタッフが誘導し 居室に戻る。\n排泄 布パンツ オムツ無し\nご飯 周り気になり止まることある 5割程度。\n施設\n食事形態→ 2000カロ 普通食で一口大 \n入浴 週に2回 更衣動作 お手伝いはある。見守り\n排便コントロール→でない時ある マグミット毎日服薬 トイレは自分で、ほぼ毎日有り 3 日に一回程度。でない時は下剤の指示はある。\n自立支援 受給者証有り 7月まで有り 限度額１万円\n訪問看護\n医療面 精神で介入週１予定\n採血 心電図あるが特殊なことはない。\n皮膚状況 特に処置なし 軟膏無し\n\nスタッフいるとついていく事あり徘徊\n",
+        "content": "要介護３ 現在 次 の申請中\nベッド マットレス センサーの３点\n\n往診 \n先生の変更無し 継続です\n精神的な面も見ていきます\n薬局\n毎食後に服薬 あります\n内容確認してクリニックさんと連携取っていきます\nデイ\n毎日 風呂は３回。生活の中でわからないとこ有りましたらお聞きください。（べつのデイでは動くこと好きだった）\n水土曜日 時間 短い。\n訪問看護\n週に一回 全身状態確認 精神面 のフォロー\nクリニックと連携し対応いたします\n",
         "reminder": "なし",
         "summary": ""
+      },
+      {
+        "id": "1797912076163",
+        "date": "2026-12-22",
+        "recorder": "杉井 宣太",
+        "carePlanStatus": "未確認",
+        "office": "鹿児島（ACG）",
+        "socialWorker": "",
+        "attendees": "施設神崎管理者、藤村さん 訪問看護 坂田さん  ",
+        "hospital": "",
+        "careManager": "",
+        "usageCategory": "介護保険レンタル",
+        "place": "田村",
+        "type": "カンファレンス時",
+        "serviceTicketStatus": "未確認",
+        "content": "１２月２５日金曜日　田村\n若年性アルツハイマー\n経緯\n63歳 男性 要介護３  50代で物忘れ 悪化で現在\n\nベッド 右から\nマットレス ２\n徘徊センサー\n\n威嚇行為 有り 受け入れ難しい。転居。青空へ\nなれるまで 不穏有り 原罪は抵抗等はない様子\n夜間 りょうみんですが 徘徊有り。\nスタッフが誘導し 居室に戻る。\n排泄 布パンツ オムツ無し\nご飯 周り気になり止まることある 5割程度。\n施設\n食事形態→ 2000カロ 普通食で一口大 \n入浴 週に2回 更衣動作 お手伝いはある。見守り\n排便コントロール→でない時ある マグミット毎日服薬 トイレは自分で、ほぼ毎日有り 3 日に一回程度。でない時は下剤の指示はある。\n自立支援 受給者証有り 7月まで有り 限度額１万円\n訪問看護\n医療面 精神で介入週１予定\n採血 心電図あるが特殊なことはない。\n皮膚状況 特に処置なし 軟膏無し\n\nスタッフいるとついていく事あり徘徊\n",
+        "summary": "",
+        "reminder": "なし",
+        "careSupportOffice": ""
       }
     ],
-    "changeRecords": [],
+    "changeRecords": [
+      {
+        "id": "kintone-197-movein-1518",
+        "recordDate": "2026-12-25",
+        "office": "鹿児島（ACG）",
+        "infoType": "施設入居新規",
+        "recorder": "kintone自動連携",
+        "billingStartDateNew": "2026-12-25",
+        "billingStopDateCancel": "",
+        "billingStopDateHospital": "",
+        "wholesalerStopContactStatus": "未対応",
+        "billingStartDateDischarge": "",
+        "wholesalerResumeContactStatus": "未対応",
+        "usageCategory": "介護保険レンタル",
+        "note": "kintoneアプリID 197から自動連携（レコード番号: 1518）"
+      }
+    ],
     "plannedEquipment": [],
     "selectedEquipment": [],
     "startDate": "",
@@ -468841,7 +469106,9 @@
     "plannedEquipment": [],
     "selectedEquipment": [],
     "startDate": "",
-    "salesRecords": []
+    "salesRecords": [],
+    "location": "",
+    "attributeHistory": []
   },
   {
     "id": "9726",
@@ -469031,6 +469298,258 @@
     "nameKana": "タケイ サチコ",
     "birthDate": "1938-09-01",
     "gender": "女性",
+    "facilityName": "",
+    "roomNumber": "",
+    "careLevel": "申請中",
+    "copayRate": "1割",
+    "insuranceCardStatus": "",
+    "burdenProportionCertificateStatus": "",
+    "currentStatus": "在宅",
+    "paymentType": "非生保",
+    "billingCategory": "",
+    "kaipokeRegistrationStatus": "未登録",
+    "insuranceNumber": "",
+    "keyPerson": {
+      "name": "",
+      "relationship": "",
+      "contact": ""
+    },
+    "careSupportOffice": "",
+    "careManager": "",
+    "address": "",
+    "medicalHistory": "",
+    "isWelfareEquipmentUser": false,
+    "meetings": [],
+    "changeRecords": [],
+    "plannedEquipment": [],
+    "selectedEquipment": [],
+    "startDate": "",
+    "salesRecords": []
+  },
+  {
+    "id": "9732",
+    "aozoraId": "9732",
+    "office": "鹿児島（ACG）",
+    "name": "山内 巧二",
+    "nameKana": "ヤマウチ コウジ",
+    "birthDate": "1947-06-16",
+    "gender": "男性",
+    "facilityName": "",
+    "roomNumber": "",
+    "careLevel": "申請中",
+    "copayRate": "1割",
+    "insuranceCardStatus": "",
+    "burdenProportionCertificateStatus": "",
+    "currentStatus": "在宅",
+    "paymentType": "非生保",
+    "billingCategory": "",
+    "kaipokeRegistrationStatus": "未登録",
+    "insuranceNumber": "",
+    "keyPerson": {
+      "name": "",
+      "relationship": "",
+      "contact": ""
+    },
+    "careSupportOffice": "",
+    "careManager": "",
+    "address": "",
+    "medicalHistory": "",
+    "isWelfareEquipmentUser": false,
+    "meetings": [],
+    "changeRecords": [],
+    "plannedEquipment": [],
+    "selectedEquipment": [],
+    "startDate": "",
+    "salesRecords": []
+  },
+  {
+    "id": "9733",
+    "aozoraId": "9733",
+    "office": "鹿児島（ACG）",
+    "name": "田平 昭夫",
+    "nameKana": "タビラ アキオ",
+    "birthDate": "1948-10-28",
+    "gender": "男性",
+    "facilityName": "",
+    "roomNumber": "",
+    "careLevel": "申請中",
+    "copayRate": "1割",
+    "insuranceCardStatus": "",
+    "burdenProportionCertificateStatus": "",
+    "currentStatus": "在宅",
+    "paymentType": "非生保",
+    "billingCategory": "",
+    "kaipokeRegistrationStatus": "未登録",
+    "insuranceNumber": "",
+    "keyPerson": {
+      "name": "",
+      "relationship": "",
+      "contact": ""
+    },
+    "careSupportOffice": "",
+    "careManager": "",
+    "address": "",
+    "medicalHistory": "",
+    "isWelfareEquipmentUser": false,
+    "meetings": [],
+    "changeRecords": [],
+    "plannedEquipment": [],
+    "selectedEquipment": [],
+    "startDate": "",
+    "salesRecords": []
+  },
+  {
+    "id": "9734",
+    "aozoraId": "9734",
+    "office": "鹿児島（ACG）",
+    "name": "オリーブ中間館",
+    "nameKana": "オリーブナカマカン",
+    "birthDate": "",
+    "gender": "男性",
+    "facilityName": "",
+    "roomNumber": "",
+    "careLevel": "申請中",
+    "copayRate": "1割",
+    "insuranceCardStatus": "",
+    "burdenProportionCertificateStatus": "",
+    "currentStatus": "在宅",
+    "paymentType": "非生保",
+    "billingCategory": "",
+    "kaipokeRegistrationStatus": "未登録",
+    "insuranceNumber": "",
+    "keyPerson": {
+      "name": "",
+      "relationship": "",
+      "contact": ""
+    },
+    "careSupportOffice": "",
+    "careManager": "",
+    "address": "",
+    "medicalHistory": "",
+    "isWelfareEquipmentUser": false,
+    "meetings": [],
+    "changeRecords": [],
+    "plannedEquipment": [],
+    "selectedEquipment": [],
+    "startDate": "",
+    "salesRecords": []
+  },
+  {
+    "id": "9735",
+    "aozoraId": "9735",
+    "office": "鹿児島（ACG）",
+    "name": "永田 幸一",
+    "nameKana": "ナガタ コウイチ",
+    "birthDate": "1956-03-26",
+    "gender": "男性",
+    "facilityName": "",
+    "roomNumber": "",
+    "careLevel": "申請中",
+    "copayRate": "1割",
+    "insuranceCardStatus": "",
+    "burdenProportionCertificateStatus": "",
+    "currentStatus": "在宅",
+    "paymentType": "非生保",
+    "billingCategory": "",
+    "kaipokeRegistrationStatus": "未登録",
+    "insuranceNumber": "",
+    "keyPerson": {
+      "name": "",
+      "relationship": "",
+      "contact": ""
+    },
+    "careSupportOffice": "",
+    "careManager": "",
+    "address": "",
+    "medicalHistory": "",
+    "isWelfareEquipmentUser": false,
+    "meetings": [],
+    "changeRecords": [],
+    "plannedEquipment": [],
+    "selectedEquipment": [],
+    "startDate": "",
+    "salesRecords": []
+  },
+  {
+    "id": "9736",
+    "aozoraId": "9736",
+    "office": "鹿児島（ACG）",
+    "name": "吉田 和夫",
+    "nameKana": "ヨシダ カズオ",
+    "birthDate": "1975-06-10",
+    "gender": "男性",
+    "facilityName": "",
+    "roomNumber": "",
+    "careLevel": "申請中",
+    "copayRate": "1割",
+    "insuranceCardStatus": "",
+    "burdenProportionCertificateStatus": "",
+    "currentStatus": "在宅",
+    "paymentType": "非生保",
+    "billingCategory": "",
+    "kaipokeRegistrationStatus": "未登録",
+    "insuranceNumber": "",
+    "keyPerson": {
+      "name": "",
+      "relationship": "",
+      "contact": ""
+    },
+    "careSupportOffice": "",
+    "careManager": "",
+    "address": "",
+    "medicalHistory": "",
+    "isWelfareEquipmentUser": false,
+    "meetings": [],
+    "changeRecords": [],
+    "plannedEquipment": [],
+    "selectedEquipment": [],
+    "startDate": "",
+    "salesRecords": []
+  },
+  {
+    "id": "9737",
+    "aozoraId": "9737",
+    "office": "鹿児島（ACG）",
+    "name": "藤野 俊介",
+    "nameKana": "フジノ シュンスケ",
+    "birthDate": "1950-07-19",
+    "gender": "男性",
+    "facilityName": "",
+    "roomNumber": "",
+    "careLevel": "申請中",
+    "copayRate": "1割",
+    "insuranceCardStatus": "",
+    "burdenProportionCertificateStatus": "",
+    "currentStatus": "在宅",
+    "paymentType": "非生保",
+    "billingCategory": "",
+    "kaipokeRegistrationStatus": "未登録",
+    "insuranceNumber": "",
+    "keyPerson": {
+      "name": "",
+      "relationship": "",
+      "contact": ""
+    },
+    "careSupportOffice": "",
+    "careManager": "",
+    "address": "",
+    "medicalHistory": "",
+    "isWelfareEquipmentUser": false,
+    "meetings": [],
+    "changeRecords": [],
+    "plannedEquipment": [],
+    "selectedEquipment": [],
+    "startDate": "",
+    "salesRecords": []
+  },
+  {
+    "id": "9738",
+    "aozoraId": "9738",
+    "office": "鹿児島（ACG）",
+    "name": "久木崎 猛",
+    "nameKana": "クキザキ タケシ",
+    "birthDate": "1951-05-21",
+    "gender": "男性",
     "facilityName": "",
     "roomNumber": "",
     "careLevel": "申請中",
